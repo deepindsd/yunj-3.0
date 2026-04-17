@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="zh-CN" style="--bg1: #1a1b3a; --bg2: #22244d; --gold: #f0b90b; --cyan: #00d4ff;"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>云际古诗文 - 中小学必背古诗文全收录</title>
+<meta name="description" content="云际古诗文收录90+首中小学必背古诗文，含原文、译文、注释、赏析。支持搜索、收藏、每日推荐，免费在线学习平台。">
+<meta name="keywords" content="古诗,古诗文,中小学必背古诗,唐诗宋词,静夜思,春晓,李白,杜甫,古诗词学习,古诗词鉴赏">
+<meta name="author" content="huangjiahaijun@outlook.com">
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;📖&lt;/text&gt;&lt;/svg&gt;">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg1:#1a1b3a;--bg2:#22244d;--bg3:#2a2d5a;--gold:#f0b90b;--cyan:#00d4ff}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg1);color:#e8eaed;min-height:100vh}
+.bg-anim{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;background:linear-gradient(135deg,var(--bg1),#252755,#1e2045)}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg2)}::-webkit-scrollbar-thumb{background:#4a4d7a;border-radius:4px}
+.nav-blur{backdrop-filter:blur(20px);background:rgba(26,27,58,.9);border-bottom:1px solid rgba(255,255,255,.1)}
+.card-h{transition:all .35s ease}.card-h:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(0,0,0,.3),0 0 30px rgba(240,185,11,.08);border-color:rgba(240,185,11,.3)!important}
+.t-gold{background:linear-gradient(135deg,#f0b90b,#ff6b35);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.btn-g{background:linear-gradient(135deg,#f0b90b,#d4a00a);color:#000;font-weight:600;border:none;cursor:pointer;transition:all .3s;border-radius:8px;padding:8px 20px}
+.btn-g:hover{box-shadow:0 0 25px rgba(240,185,11,.4);transform:scale(1.02)}
+.page-enter{animation:pI .4s ease forwards}@keyframes pI{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.modal-bg{backdrop-filter:blur(6px);background:rgba(20,22,50,.65)}
+.modal-box{animation:mI .3s ease}@keyframes mI{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+.tag-p{transition:all .2s;cursor:pointer;padding:6px 16px;border-radius:20px;border:1px solid rgba(255,255,255,.2);font-size:13px;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center}.tag-p:hover{border-color:var(--gold)!important;background:rgba(240,185,11,.12)}
+.tag-p.active{border-color:var(--gold)!important;background:rgba(240,185,11,.18)!important;color:var(--gold)!important}
+.admin-tab{transition:all .2s;cursor:pointer;border-left:3px solid transparent;padding:10px 16px;display:block}
+.admin-tab:hover,.admin-tab.active{background:rgba(240,185,11,.1);border-left-color:var(--gold);color:var(--gold)}
+.stat-card{cursor:pointer;transition:all .2s;border-radius:12px;padding:20px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06)}.stat-card:hover{transform:scale(1.03);box-shadow:0 8px 25px rgba(0,0,0,.3)}
+input,textarea,select{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#e8eaed;border-radius:8px;padding:8px 12px;outline:none;transition:border-color .2s;width:100%}
+input:focus,textarea:focus,select:focus{border-color:var(--gold)}
+textarea{resize:vertical;min-height:80px}
+.glass{background:rgba(255,255,255,.07);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);border-radius:12px}
+.poem-card{border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:16px;background:rgba(255,255,255,.04);transition:all .3s}
+.poem-card:hover{border-color:rgba(240,185,11,.25);background:rgba(255,255,255,.07);transform:translateY(-2px)}
+.scrollbar-hide::-webkit-scrollbar{display:none}.scrollbar-hide{-ms-overflow-style:none;scrollbar-width:none}
+/* ========== 360安全云验证页面（独立作用域）========== */
+#v360{position:fixed;top:0;left:0;width:100%;height:100%;z-index:99999;background:#fff;display:flex;justify-content:center;align-items:center}
+#v360 .vb{width:800px;max-width:92%;padding:50px 40px;text-align:center}
+#v360 .vtip{position:absolute;top:12px;right:20px;background:#fffbe6;color:#d48806;padding:6px 16px;border-radius:16px;font-size:13px;font-weight:500}
+#v360 .vg{margin-bottom:32px}
+#v360 .vm{font-size:40px;font-weight:bold;color:#0066FF;margin-bottom:8px}
+#v360 .vs{font-size:18px;color:#333;margin-bottom:4px}
+#v360 .ve{font-size:12px;color:#999;text-transform:uppercase;letter-spacing:1px}
+#v360 .vdg{margin-bottom:36px}
+#v360 .vdt{font-size:18px;color:#333;margin-bottom:10px;font-weight:500}
+#v360 .vdd{font-size:14px;color:#666;line-height:1.9}
+#v360 .vls{display:flex;flex-direction:column;align-items:center;gap:16px;margin-bottom:30px}
+/* Windows实心旋转圈 */
+#v360 .vsp{width:60px;height:60px;border:5px solid #E8E8E8;border-top-color:#0066FF;border-radius:50%;animation:vspin 1s linear infinite;will-change:transform;-webkit-backface-visibility:hidden}
+@keyframes vspin{to{transform:rotate(360deg)}}
+#v360 .vlt{font-size:15px;color:#666;font-weight:500}
+/* 进度条 */
+#v360 .vpb{width:100%;max-width:480px;height:8px;background:#F5F5F5;border-radius:4px;overflow:hidden}
+#v360 .vpf{height:100%;background:#0066FF;border-radius:4px;width:0%;transition:width .15s linear}
+#v360 .vfi{font-size:12px;color:#bbb;line-height:1.8;margin-top:10px}
+#v360 .vfi a{color:#0066FF;text-decoration:none;margin:0 8px}
+@media(max-width:768px){#v360 .vb{padding:35px 25px}#v360 .vm{font-size:32px}#v360 .vs{font-size:16px}#v360 .ve{font-size:11px}#v360 .vdt{font-size:16px}#v360 .vdd{font-size:13px}#v360 .vsp{width:50px;height:50px;border-width:4px}#v360 .vpb{height:6px}#v360 .vlt{font-size:14px}}
+</style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-4{bottom:1rem}.right-4{right:1rem}.top-0{top:0px}.z-50{z-index:50}.z-\[100\]{z-index:100}.mx-4{margin-left:1rem;margin-right:1rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-2{margin-bottom:0.5rem}.ml-12{margin-left:3rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-8{margin-top:2rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mt-20{margin-top:5rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-32{height:8rem}.h-11{height:2.75rem}.h-4{height:1rem}.max-h-\[85vh\]{max-height:85vh}.w-10{width:2.5rem}.w-full{width:100%}.w-48{width:12rem}.w-4{width:1rem}.min-w-0{min-width:0px}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-\[200px\]{max-width:200px}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-5{gap:1.25rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-2\.5{gap:0.625rem}.gap-x-6{column-gap:1.5rem}.gap-x-8{column-gap:2rem}.gap-y-3{row-gap:0.75rem}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.whitespace-pre-line{white-space:pre-line}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded{border-radius:0.25rem}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-t{border-top-width:1px}.border-b{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-cyan-500\/20{border-color:rgb(6 182 212 / 0.2)}.border-purple-500\/20{border-color:rgb(168 85 247 / 0.2)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-yellow-500\/20{border-color:rgb(234 179 8 / 0.2)}.border-white\/5{border-color:rgb(255 255 255 / 0.05)}.border-yellow-500{--tw-border-opacity:1;border-color:rgb(234 179 8 / var(--tw-border-opacity, 1))}.border-red-900\/30{border-color:rgb(127 29 29 / 0.3)}.border-yellow-500\/40{border-color:rgb(234 179 8 / 0.4)}.bg-\[\#162047\]{--tw-bg-opacity:1;background-color:rgb(22 32 71 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-cyan-500\/10{background-color:rgb(6 182 212 / 0.1)}.bg-purple-500\/10{background-color:rgb(168 85 247 / 0.1)}.bg-yellow-500\/10{background-color:rgb(234 179 8 / 0.1)}.bg-black\/20{background-color:rgb(0 0 0 / 0.2)}.bg-green-600\/80{background-color:rgb(22 163 74 / 0.8)}.bg-red-600\/80{background-color:rgb(220 38 38 / 0.8)}.bg-red-700{--tw-bg-opacity:1;background-color:rgb(185 28 28 / var(--tw-bg-opacity, 1))}.bg-red-950\/30{background-color:rgb(69 10 10 / 0.3)}.bg-white\/\[0\.03\]{background-color:rgb(255 255 255 / 0.03)}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-blue-500{--tw-gradient-from:#3b82f6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(59 130 246 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-cyan-500{--tw-gradient-from:#06b6d4 var(--tw-gradient-from-position);--tw-gradient-to:rgb(6 182 212 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-green-500{--tw-gradient-from:#22c55e var(--tw-gradient-from-position);--tw-gradient-to:rgb(34 197 94 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-indigo-500{--tw-gradient-from:#6366f1 var(--tw-gradient-from-position);--tw-gradient-to:rgb(99 102 241 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-purple-500{--tw-gradient-from:#a855f7 var(--tw-gradient-from-position);--tw-gradient-to:rgb(168 85 247 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-red-500{--tw-gradient-from:#ef4444 var(--tw-gradient-from-position);--tw-gradient-to:rgb(239 68 68 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-red-600{--tw-gradient-from:#dc2626 var(--tw-gradient-from-position);--tw-gradient-to:rgb(220 38 38 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-yellow-500{--tw-gradient-from:#eab308 var(--tw-gradient-from-position);--tw-gradient-to:rgb(234 179 8 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-blue-500{--tw-gradient-to:#3b82f6 var(--tw-gradient-to-position)}.to-cyan-500{--tw-gradient-to:#06b6d4 var(--tw-gradient-to-position)}.to-orange-500{--tw-gradient-to:#f97316 var(--tw-gradient-to-position)}.to-pink-500{--tw-gradient-to:#ec4899 var(--tw-gradient-to-position)}.to-red-400{--tw-gradient-to:#f87171 var(--tw-gradient-to-position)}.to-teal-500{--tw-gradient-to:#14b8a6 var(--tw-gradient-to-position)}.to-violet-500{--tw-gradient-to:#8b5cf6 var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.p-6{padding:1.5rem}.p-8{padding:2rem}.p-4{padding:1rem}.p-3{padding:0.75rem}.p-5{padding:1.25rem}.px-4{padding-left:1rem;padding-right:1rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.px-8{padding-left:2rem;padding-right:2rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.pb-2{padding-bottom:0.5rem}.pb-20{padding-bottom:5rem}.pt-1{padding-top:0.25rem}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-base{font-size:1rem;line-height:1.5rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.leading-relaxed{line-height:1.625}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-yellow-400{--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.text-cyan-300{--tw-text-opacity:1;color:rgb(103 232 249 / var(--tw-text-opacity, 1))}.text-cyan-400{--tw-text-opacity:1;color:rgb(34 211 238 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-purple-300{--tw-text-opacity:1;color:rgb(216 180 254 / var(--tw-text-opacity, 1))}.text-red-400{--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-green-400{--tw-text-opacity:1;color:rgb(74 222 128 / var(--tw-text-opacity, 1))}.text-red-300{--tw-text-opacity:1;color:rgb(252 165 165 / var(--tw-text-opacity, 1))}.text-red-400\/70{color:rgb(248 113 113 / 0.7)}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-400\/80{color:rgb(250 204 21 / 0.8)}.accent-yellow-500{accent-color:#eab308}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-yellow-500\/20{--tw-shadow-color:rgb(234 179 8 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-white\/5:hover{background-color:rgb(255 255 255 / 0.05)}.hover\:bg-green-500:hover{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.hover\:bg-red-500:hover{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.hover\:bg-red-600:hover{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.hover\:bg-red-950\/50:hover{background-color:rgb(69 10 10 / 0.5)}.hover\:bg-white\/\[0\.06\]:hover{background-color:rgb(255 255 255 / 0.06)}.hover\:bg-yellow-500\/10:hover{background-color:rgb(234 179 8 / 0.1)}.hover\:text-yellow-400:hover{--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.hover\:text-white\/90:hover{color:rgb(255 255 255 / 0.9)}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}@media (min-width: 768px){.md\:block{display:block}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.md\:text-5xl{font-size:3rem;line-height:1}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style><style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-4{bottom:1rem}.right-4{right:1rem}.top-0{top:0px}.z-50{z-index:50}.z-\[100\]{z-index:100}.mx-4{margin-left:1rem;margin-right:1rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.ml-12{margin-left:3rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mt-5{margin-top:1.25rem}.mt-20{margin-top:5rem}.mb-1\.5{margin-bottom:0.375rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-24{height:6rem}.h-4{height:1rem}.max-h-\[85vh\]{max-height:85vh}.w-10{width:2.5rem}.w-full{width:100%}.w-48{width:12rem}.w-4{width:1rem}.min-w-0{min-width:0px}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.max-w-\[200px\]{max-width:200px}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-5{gap:1.25rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-2\.5{gap:0.625rem}.gap-x-6{column-gap:1.5rem}.gap-x-8{column-gap:2rem}.gap-y-3{row-gap:0.75rem}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.whitespace-pre-line{white-space:pre-line}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-t{border-top-width:1px}.border-b{border-bottom-width:1px}.border-white\/10{border-color:rgb(255 255 255 / 0.1)}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-cyan-500\/20{border-color:rgb(6 182 212 / 0.2)}.border-purple-500\/20{border-color:rgb(168 85 247 / 0.2)}.border-yellow-500\/20{border-color:rgb(234 179 8 / 0.2)}.border-white\/5{border-color:rgb(255 255 255 / 0.05)}.border-red-900\/30{border-color:rgb(127 29 29 / 0.3)}.border-yellow-500\/40{border-color:rgb(234 179 8 / 0.4)}.bg-\[\#162047\]{--tw-bg-opacity:1;background-color:rgb(22 32 71 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-cyan-500\/10{background-color:rgb(6 182 212 / 0.1)}.bg-purple-500\/10{background-color:rgb(168 85 247 / 0.1)}.bg-yellow-500\/10{background-color:rgb(234 179 8 / 0.1)}.bg-black\/20{background-color:rgb(0 0 0 / 0.2)}.bg-green-600\/80{background-color:rgb(22 163 74 / 0.8)}.bg-red-600\/80{background-color:rgb(220 38 38 / 0.8)}.bg-red-700{--tw-bg-opacity:1;background-color:rgb(185 28 28 / var(--tw-bg-opacity, 1))}.bg-red-950\/30{background-color:rgb(69 10 10 / 0.3)}.bg-white\/\[0\.03\]{background-color:rgb(255 255 255 / 0.03)}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-blue-500{--tw-gradient-from:#3b82f6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(59 130 246 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-cyan-500{--tw-gradient-from:#06b6d4 var(--tw-gradient-from-position);--tw-gradient-to:rgb(6 182 212 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-green-500{--tw-gradient-from:#22c55e var(--tw-gradient-from-position);--tw-gradient-to:rgb(34 197 94 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-indigo-500{--tw-gradient-from:#6366f1 var(--tw-gradient-from-position);--tw-gradient-to:rgb(99 102 241 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-purple-500{--tw-gradient-from:#a855f7 var(--tw-gradient-from-position);--tw-gradient-to:rgb(168 85 247 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-red-500{--tw-gradient-from:#ef4444 var(--tw-gradient-from-position);--tw-gradient-to:rgb(239 68 68 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-red-600{--tw-gradient-from:#dc2626 var(--tw-gradient-from-position);--tw-gradient-to:rgb(220 38 38 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-yellow-500{--tw-gradient-from:#eab308 var(--tw-gradient-from-position);--tw-gradient-to:rgb(234 179 8 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-amber-500{--tw-gradient-to:#f59e0b var(--tw-gradient-to-position)}.to-blue-500{--tw-gradient-to:#3b82f6 var(--tw-gradient-to-position)}.to-cyan-500{--tw-gradient-to:#06b6d4 var(--tw-gradient-to-position)}.to-orange-500{--tw-gradient-to:#f97316 var(--tw-gradient-to-position)}.to-pink-500{--tw-gradient-to:#ec4899 var(--tw-gradient-to-position)}.to-red-400{--tw-gradient-to:#f87171 var(--tw-gradient-to-position)}.to-teal-500{--tw-gradient-to:#14b8a6 var(--tw-gradient-to-position)}.to-violet-500{--tw-gradient-to:#8b5cf6 var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.p-6{padding:1.5rem}.p-8{padding:2rem}.p-4{padding:1rem}.p-3{padding:0.75rem}.p-5{padding:1.25rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.px-8{padding-left:2rem;padding-right:2rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.pb-2{padding-bottom:0.5rem}.pb-20{padding-bottom:5rem}.pt-1{padding-top:0.25rem}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-base{font-size:1rem;line-height:1.5rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.leading-relaxed{line-height:1.625}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-yellow-400{--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.text-cyan-300{--tw-text-opacity:1;color:rgb(103 232 249 / var(--tw-text-opacity, 1))}.text-cyan-400{--tw-text-opacity:1;color:rgb(34 211 238 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-purple-300{--tw-text-opacity:1;color:rgb(216 180 254 / var(--tw-text-opacity, 1))}.text-red-400{--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-green-400{--tw-text-opacity:1;color:rgb(74 222 128 / var(--tw-text-opacity, 1))}.text-red-300{--tw-text-opacity:1;color:rgb(252 165 165 / var(--tw-text-opacity, 1))}.text-red-400\/70{color:rgb(248 113 113 / 0.7)}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-400\/80{color:rgb(250 204 21 / 0.8)}.accent-yellow-500{accent-color:#eab308}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-yellow-500\/20{--tw-shadow-color:rgb(234 179 8 / 0.2);--tw-shadow:var(--tw-shadow-colored)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-white\/5:hover{background-color:rgb(255 255 255 / 0.05)}.hover\:bg-green-500:hover{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.hover\:bg-red-500:hover{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.hover\:bg-red-600:hover{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.hover\:bg-red-950\/50:hover{background-color:rgb(69 10 10 / 0.5)}.hover\:bg-white\/\[0\.06\]:hover{background-color:rgb(255 255 255 / 0.06)}.hover\:bg-yellow-500\/10:hover{background-color:rgb(234 179 8 / 0.1)}.hover\:text-yellow-400:hover{--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.hover\:text-white\/90:hover{color:rgb(255 255 255 / 0.9)}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}@media (min-width: 768px){.md\:block{display:block}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.md\:text-5xl{font-size:3rem;line-height:1}}@media (min-width: 1024px){.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}</style></head>
+<body>
+<!-- 360验证页面 -->
+<div id="v360">
+<div class="vb">
+    <div class="vtip">安全验证中</div>
+    <div class="vg">
+        <div class="vm">360安全云</div>
+        <div class="vs">360企业安全云</div>
+        <div class="ve">Enterprise Security Cloud</div>
+    </div>
+    <div class="vdg">
+        <div class="vdt">正在验证您的访问权限</div>
+        <div class="vdd">为保障您的网络安全，360安全云正在对本次访问进行全方位安全检测<br>请稍候，验证完成后将自动跳转至网站首页</div>
+    </div>
+    <div class="vls">
+        <div class="vsp"></div>
+        <div class="vlt">验证通过，正在跳转...</div>
+        <div class="vpb"><div class="vpf" style="width: 100%;"></div></div>
+    </div>
+    <div class="vfi">由360企业安全云提供全面安全防护 | <a href="javascript:void(0)">隐私政策</a> | <a href="javascript:void(0)">服务条款</a></div>
+</div>
+</div>
+<div class="bg-anim"></div>
+<nav class="nav-blur sticky top-0 z-50 px-4 py-3">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-2 cursor-pointer" onclick="showPage('home')">
+<span class="text-2xl">📖</span>
+<span class="text-lg font-bold t-gold" id="navSiteName">云际古诗文</span>
+</div>
+<div class="hidden md:flex items-center gap-5 text-sm" id="navDesktop"><a onclick="showPage('home')" class="cursor-pointer hover:text-yellow-400 transition">首页</a><a onclick="showPage('list')" class="cursor-pointer hover:text-yellow-400 transition">全部诗文</a><a onclick="checkLogin('favorites')" class="cursor-pointer hover:text-yellow-400 transition" id="navFav">我的收藏</a><a onclick="showPage('daily')" class="cursor-pointer hover:text-yellow-400 transition">每日推荐</a><a onclick="checkLogin('community')" class="cursor-pointer hover:text-yellow-400 transition">社区</a></div>
+<div class="hidden md:flex items-center gap-3 text-sm ml-12" id="userArea"><button onclick="showPage('login')" class="btn-g px-3 py-1.5 text-xs rounded-lg">登录</button>
+    <button onclick="showPage('register')" class="px-3 py-1.5 text-xs rounded-lg border border-white/20 hover:bg-white/5 transition">注册</button></div>
+<button class="md:hidden text-xl" onclick="toggleMobile()">☰</button>
+</div>
+<div id="mobileMenu" class="hidden md:hidden mt-3 pb-2 flex flex-col gap-1 text-sm">
+<div id="navMobile"><a onclick="showPage('home');closeMobile()" class="py-2 px-3 rounded hover:bg-white/5 cursor-pointer">首页</a><a onclick="showPage('list');closeMobile()" class="py-2 px-3 rounded hover:bg-white/5 cursor-pointer">全部诗文</a><a onclick="checkLogin('favorites');closeMobile()" class="py-2 px-3 rounded hover:bg-white/5 cursor-pointer">我的收藏</a><a onclick="showPage('daily');closeMobile()" class="py-2 px-3 rounded hover:bg-white/5 cursor-pointer">每日推荐</a><a onclick="checkLogin('community');closeMobile()" class="py-2 px-3 rounded hover:bg-white/5 cursor-pointer">社区</a></div>
+<div id="mobileUserArea" class="border-t border-white/10 pt-1 mt-1"><button onclick="showPage('login')" class="btn-g px-3 py-1.5 text-xs rounded-lg">登录</button>
+    <button onclick="showPage('register')" class="px-3 py-1.5 text-xs rounded-lg border border-white/20 hover:bg-white/5 transition">注册</button></div>
+</div>
+</nav>
+<div id="app" class="max-w-7xl mx-auto px-4 py-6 pb-20 page-enter"></div>
+<footer class="border-t border-white/10 mt-8 relative">
+  <div class="max-w-7xl mx-auto px-4 py-6 text-center text-sm text-gray-500">
+    <p class="mb-2" id="footerCopyright">© 2026 云际古诗文 · 中小学必背古诗文学习平台</p>
+    <p id="footerDisclaimer">本站所有古诗文内容仅供学习交流使用，版权归原作者及出版社所有</p>
+    <p class="mt-2" id="footerHosting">本站已接入360企业安全云，网站域名由Git全球开发者联盟以及Biying静态托管</p>
+    <p class="mt-2">开发者邮箱：<a href="mailto:huangjiahaijun@outlook.com" id="footerEmailLink" class="text-yellow-400 hover:underline">huangjiahaijun@outlook.com</a></p>
+  </div>
+  <div onclick="showPage('admin-login')" class="absolute bottom-4 right-4 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center cursor-pointer transition" id="adminEntryBtn" title="管理后台" data-opacity="0.1" style="opacity: 0.1;">⚙️</div>
+</footer>
+<div id="modal" class="fixed inset-0 z-[100] items-center justify-center modal-bg hidden" onclick="if(event.target===this)closeModal()">
+<div class="modal-box bg-[#162047] rounded-2xl border border-white/10 shadow-2xl max-w-3xl w-full mx-4 max-h-[85vh] overflow-y-auto" id="modalBody"><div class="p-6 text-center max-w-md" style="text-align:center;max-width:400px;margin:0 auto;">
+    <div class="text-3xl mb-3">📢</div>
+    <h3 class="text-xl font-bold t-gold mb-3">网站公告</h3>
+    <p class="text-gray-300 text-sm whitespace-pre-line leading-relaxed" style="text-align:center;word-break:break-word;">本站已更新3.1版本，关闭1.9以下版本，停止对2.45版本网站的后续维护和更新工作。</p>
+    <button onclick="closeModal()" class="btn-g mt-4 px-6 py-2 text-sm">我知道了</button>
+  </div></div>
+</div>
+<script>
+// ========== 古诗文数据（90首） ==========
+const D=[
+{id:1,t:"静夜思",a:"李白",d:"唐",g:"小学",tp:"诗",c:"床前明月光，疑是地上霜。\n举头望明月，低头思故乡。",tr:"明亮的月光洒在床前，好像地上泛起一层白霜。抬头看那窗外明月，不由得低头沉思，想起远方的家乡。",n:"①床前：床的前面 ②疑：怀疑 ③举头：抬头",ap:"这首诗写的是在寂静的月夜思念家乡的感受。诗的前两句写诗人在客居他乡的特定环境中一刹那间产生的错觉，后两句通过动作神态的刻画，深化思乡之情。"},
+{id:2,t:"春晓",a:"孟浩然",d:"唐",g:"小学",tp:"诗",c:"春眠不觉晓，处处闻啼鸟。\n夜来风雨声，花落知多少。",tr:"春天的夜晚一直甜甜地睡到天亮，醒来时只听见到处是鸟叫声。回想昨夜阵阵风雨声，不知吹落了多少花瓣。",n:"①晓：天刚亮 ②不觉晓：不知不觉天就亮了",ap:"这首诗是诗人隐居鹿门山时所作，意境十分优美。诗人抓住春天早晨刚醒来时的一瞬间展开描写和联想。"},
+{id:3,t:"咏鹅",a:"骆宾王",d:"唐",g:"小学",tp:"诗",c:"鹅鹅鹅，曲项向天歌。\n白毛浮绿水，红掌拨清波。",tr:"鹅，鹅，鹅，弯着脖子朝天唱歌。白色的羽毛漂浮在绿水上，红色的脚掌拨动清清的水波。",n:"①曲项：弯着脖子 ②拨：划动",ap:"这是骆宾王七岁时写的诗，以生动活泼的语言描绘了鹅的外形和动作，色彩鲜明。"},
+{id:4,t:"悯农（其二）",a:"李绅",d:"唐",g:"小学",tp:"诗",c:"锄禾日当午，汗滴禾下土。\n谁知盘中餐，粒粒皆辛苦。",tr:"农民在正午烈日下锄禾，汗水从身上滴下落在禾苗生长的土地上。谁知道盘中的饭食，每一粒都来自农民的辛苦。",n:"①禾：禾苗 ②盘中餐：碗里的饭食",ap:"这首诗概括地表现了农民终年辛勤劳动的生活，最后以蕴意深远的格言，表达了诗人对农民真挚的同情之心。"},
+{id:5,t:"登鹳雀楼",a:"王之涣",d:"唐",g:"小学",tp:"诗",c:"白日依山尽，黄河入海流。\n欲穷千里目，更上一层楼。",tr:"太阳依傍山峦渐渐下落，黄河向着大海滔滔东流。如果要想遍览千里风光，那就请再登上一层高楼。",n:"①鹳雀楼：在山西省永济市 ②穷：尽",ap:"此诗前两句写的是自然景色，后两句写意，把哲理与景物、情势溶化得天衣无缝。"},
+{id:6,t:"望庐山瀑布",a:"李白",d:"唐",g:"小学",tp:"诗",c:"日照香炉生紫烟，遥看瀑布挂前川。\n飞流直下三千尺，疑是银河落九天。",tr:"太阳照射香炉峰生出袅袅紫烟，远远望去瀑布像长河悬挂山前。仿佛三千尺水流飞奔直冲而下，莫非是银河从九天云外落下。",n:"①香炉：指香炉峰 ②九天：极高的天空",ap:"这首诗运用了大胆的夸张和丰富的想象，'飞流直下三千尺，疑是银河落九天'生动描绘了庐山瀑布的壮丽景色。"},
+{id:7,t:"绝句",a:"杜甫",d:"唐",g:"小学",tp:"诗",c:"两个黄鹂鸣翠柳，一行白鹭上青天。\n窗含西岭千秋雪，门泊东吴万里船。",tr:"两只黄鹂在翠绿的柳枝间鸣叫，一行白鹭向湛蓝的高空飞翔。西岭雪山的景色仿佛嵌在窗框里，门前的江面上停泊着来自东吴的航船。",n:"①含：镶嵌 ②西岭：指岷山",ap:"这首诗一句一景，构成一幅壮阔的画卷。黄鹂、翠柳、白鹭、青天色彩鲜明，动静结合。"},
+{id:8,t:"江雪",a:"柳宗元",d:"唐",g:"小学",tp:"诗",c:"千山鸟飞绝，万径人踪灭。\n孤舟蓑笠翁，独钓寒江雪。",tr:"群山中的鸟儿飞得不见踪影，所有的道路上都不见人的踪迹。只有一条小船上，一个穿着蓑衣戴着斗笠的老翁，独自在大雪覆盖的寒冷江面上垂钓。",n:"①绝：消失 ②踪：踪迹 ③蓑笠翁：披蓑衣戴斗笠的老翁",ap:"这首诗用极其简洁的语言，描绘出一幅幽静寒冷的'寒江独钓图'，表现了诗人清高孤傲的情怀。"},
+{id:9,t:"望天门山",a:"李白",d:"唐",g:"小学",tp:"诗",c:"天门中断楚江开，碧水东流至此回。\n两岸青山相对出，孤帆一片日边来。",tr:"天门山被长江从中断开，碧绿的江水向东流到这里回旋澎湃。两岸的青山相互对峙，一只小船从太阳升起的地方驶来。",n:"①天门山：位于安徽省 ②楚江：长江 ③回：回旋",ap:"此诗描写了天门山的雄奇壮观和江水奔流之势，画面壮阔。"},
+{id:10,t:"送元二使安西",a:"王维",d:"唐",g:"小学",tp:"诗",c:"渭城朝雨浥轻尘，客舍青青柳色新。\n劝君更尽一杯酒，西出阳关无故人。",tr:"清晨的微雨湿润了渭城地面的浮尘，旅馆旁柳树的枝叶翠嫩一新。真诚地劝你再干一杯送别酒，向西出了阳关就再也见不到老朋友了。",n:"①浥：湿润 ②阳关：在今甘肃省敦煌市西南",ap:"这是一首送别名作，深挚的情谊包含在'更尽一杯酒'的劝酒中。"},
+{id:11,t:"出塞",a:"王昌龄",d:"唐",g:"小学",tp:"诗",c:"秦时明月汉时关，万里长征人未还。\n但使龙城飞将在，不教胡马度阴山。",tr:"秦汉时的明月和边关，出征万里的人还没有回来。只要有像飞将军李广那样的名将守边，绝不会让敌人的骑兵越过阴山。",n:"①但使：只要 ②龙城飞将：指汉朝名将李广 ③教：令，使",ap:"这首诗被称为唐人七绝的压卷之作，表达了对驻守边疆将士的深切同情和对国家安宁的渴望。"},
+{id:12,t:"早发白帝城",a:"李白",d:"唐",g:"小学",tp:"诗",c:"朝辞白帝彩云间，千里江陵一日还。\n两岸猿声啼不住，轻舟已过万重山。",tr:"清晨告别五彩云霞中的白帝城，千里之遥的江陵一天就可以到达。两岸猿猴的啼声不断回荡，轻快的小舟已穿过万重青山。",n:"①白帝城：在今重庆市奉节县 ②江陵：在今湖北省荆州市",ap:"此诗洋溢着诗人经过艰难岁月之后突然迸发的一种豪情欢悦，气势豪迈，语言轻快。"},
+{id:13,t:"游子吟",a:"孟郊",d:"唐",g:"小学",tp:"诗",c:"慈母手中线，游子身上衣。\n临行密密缝，意恐迟迟归。\n谁言寸草心，报得三春晖。",tr:"慈爱的母亲手中的针线，为即将远行的儿子缝制身上的衣服。临行前一针一线密密缝好，担心的是儿子迟迟不能回来。谁说像小草那样微弱的孝心，能报答得了像春日阳光般深厚的母爱呢？",n:"①寸草心：比喻微小的心意 ②三春晖：春天的阳光，比喻母爱",ap:"这首诗以'线'和'衣'为意象，通过母亲缝衣的细节描写，表现了深挚的母爱，感人至深。"},
+{id:14,t:"清明",a:"杜牧",d:"唐",g:"小学",tp:"诗",c:"清明时节雨纷纷，路上行人欲断魂。\n借问酒家何处有？牧童遥指杏花村。",tr:"清明节这天细雨纷纷，路上远行的人好像断了魂一样迷茫凄凉。请问哪里有酒家？牧童远远指着一个杏花深处的村庄。",n:"①纷纷：形容雨下得密 ②断魂：形容伤感极深",ap:"此诗写清明春雨中所见，一问一答的写法，在迷茫凄冷中透出一丝希望。"},
+{id:15,t:"江南春",a:"杜牧",d:"唐",g:"小学",tp:"诗",c:"千里莺啼绿映红，水村山郭酒旗风。\n南朝四百八十寺，多少楼台烟雨中。",tr:"辽阔的江南到处莺歌燕舞，绿树红花相映，水边村寨山麓城郭处处酒旗飘动。南朝遗留下的四百八十多座古寺，无数的楼台全笼罩在风烟云雨中。",n:"①山郭：靠山的城墙 ②酒旗：酒店门前悬挂的旗帜",ap:"这首诗描绘了江南春天的绚丽景色，前两句写明媚的春光，后两句转入烟雨蒙蒙。"},
+{id:16,t:"枫桥夜泊",a:"张继",d:"唐",g:"小学",tp:"诗",c:"月落乌啼霜满天，江枫渔火对愁眠。\n姑苏城外寒山寺，夜半钟声到客船。",tr:"月亮已落下，乌鸦啼叫寒气满天，对着江边枫树和渔火忧愁而眠。姑苏城外那寂寞的寒山古寺，半夜里敲钟的声音传到了客船。",n:"①姑苏：苏州的别称 ②寒山寺：在苏州市西",ap:"此诗精确而细腻地描述了一个客船夜泊者对江南深秋夜景的观察和感受。"},
+{id:17,t:"小儿垂钓",a:"胡令能",d:"唐",g:"小学",tp:"诗",c:"蓬头稚子学垂纶，侧坐莓苔草映身。\n路人借问遥招手，怕得鱼惊不应人。",tr:"一个蓬头垢面的小孩在学钓鱼，侧身坐在青苔上，野草遮映了他的身体。过路的人向他问路，他远远地摆手不回答，怕惊动了鱼儿不上钩。",n:"①垂纶：钓鱼 ②莓苔：青苔",ap:"这首诗以生动传神的笔触，刻画了一个天真烂漫、专注钓鱼的儿童形象。"},
+{id:18,t:"山行",a:"杜牧",d:"唐",g:"小学",tp:"诗",c:"远上寒山石径斜，白云生处有人家。\n停车坐爱枫林晚，霜叶红于二月花。",tr:"沿着弯弯曲曲的小路上山，在白云深处还有人家。停下车来是因为喜爱这深秋枫林晚景，染过秋霜的枫叶比二月的春花还要红艳。",n:"①坐：因为 ②霜叶：被秋霜染过的枫叶",ap:"'霜叶红于二月花'是千古名句，通过对比，突出了秋天枫叶的火红与美丽。"},
+{id:19,t:"墨梅",a:"王冕",d:"元",g:"小学",tp:"诗",c:"吾家洗砚池头树，朵朵花开淡墨痕。\n不要人夸好颜色，只留清气满乾坤。",tr:"我家洗砚池边的梅花树，朵朵花开都像是用淡淡的墨迹点画而成。它不需要别人夸奖颜色多么好看，只是将清香之气弥漫在天地之间。",n:"①洗砚池：写字洗笔的池子 ②乾坤：天地之间",ap:"这首诗表面上是在赞美墨梅，实则是借梅自喻，表达了诗人不向世俗献媚的高尚情操。"},
+{id:20,t:"竹石",a:"郑燮",d:"清",g:"小学",tp:"诗",c:"咬定青山不放松，立根原在破岩中。\n千磨万击还坚劲，任尔东西南北风。",tr:"紧紧咬住青山毫不放松，竹根原本就扎在破裂的岩石之中。经受千万次磨炼依然坚韧挺拔，任凭东西南北风的吹打。",n:"①咬定：比喻根扎得结实 ②尔：你",ap:"这首诗着力表现了竹子那顽强而又执着的品质，借物言志。"},
+{id:21,t:"示儿",a:"陆游",d:"宋",g:"初中",tp:"诗",c:"死去元知万事空，但悲不见九州同。\n王师北定中原日，家祭无忘告乃翁。",tr:"本来就知道人死后万事皆空，只是悲伤没能看到祖国的统一。当大宋军队收复中原失地的那一天，在家祭时千万别忘了把这个好消息告诉你的父亲。",n:"①元知：本来就知道 ②九州同：全国统一 ③乃翁：你的父亲",ap:"这是陆游的临终遗嘱，也是一首传诵千古的爱国名篇，诗人至死不忘收复失地。"},
+{id:22,t:"望岳",a:"杜甫",d:"唐",g:"初中",tp:"诗",c:"岱宗夫如何？齐鲁青未了。\n造化钟神秀，阴阳割昏晓。\n荡胸生曾云，决眦入归鸟。\n会当凌绝顶，一览众山小。",tr:"五岳之首泰山是什么样？齐鲁大地上那青翠的山色望不到尽头。大自然把神奇秀丽集中在泰山上，山的南北两面一面明亮一面昏暗。层云升腾荡涤胸中沟壑，眼角圆睁目送归鸟入山。一定要登上泰山顶峰，俯瞰群山豪情满怀。",n:"①岱宗：泰山 ②钟：聚集 ③决眦：眼角几乎要裂开",ap:"'会当凌绝顶，一览众山小'千百年来为人们传诵，表现了诗人不怕困难敢于攀登绝顶的雄心壮志。"},
+{id:23,t:"春望",a:"杜甫",d:"唐",g:"初中",tp:"诗",c:"国破山河在，城春草木深。\n感时花溅泪，恨别鸟惊心。\n烽火连三月，家书抵万金。\n白头搔更短，浑欲不胜簪。",tr:"国都已经沦陷，只有山河依然存在，春天来了城中却是杂草丛生。感伤时局看到花开不禁落泪，怨恨离别听到鸟鸣也会心惊。战火连绵已持续了好几个月，一封家书抵得上万两黄金。",n:"①国破：国都沦陷 ②烽火：战火 ③抵：值 ④浑：简直",ap:"'烽火连三月，家书抵万金'成为千古传诵的名句，反映了诗人忧国忧民的爱国主义精神。"},
+{id:24,t:"赤壁",a:"杜牧",d:"唐",g:"初中",tp:"诗",c:"折戟沉沙铁未销，自将磨洗认前朝。\n东风不与周郎便，铜雀春深锁二乔。",tr:"一支折断的铁戟沉没在水底的沙中还没有销蚀，拿起来磨洗干净认出是前朝的遗物。假如东风不给周瑜以方便，结局恐怕是曹操取胜。",n:"①折戟：折断的铁戟 ②周郎：周瑜 ③铜雀：铜雀台",ap:"这首咏史诗借物起兴，含蓄地表达了诗人对历史兴亡的感慨。"},
+{id:25,t:"渔家傲·秋思",a:"范仲淹",d:"宋",g:"初中",tp:"词",c:"塞下秋来风景异，衡阳雁去无留意。四面边声连角起，千嶂里，长烟落日孤城闭。\n浊酒一杯家万里，燕然未勒归无计。羌管悠悠霜满地，人不寐，将军白发征夫泪。",tr:"边境上秋天一来风景全异，向衡阳飞去的雁群毫无留恋。四面八方传来边地悲声伴随着号角，千山万岭中，长烟直上落日斜照孤城紧闭。喝一杯陈酒怀念万里之外的家乡，燕然山上还未刻上平胡的功绩回家无望。",n:"①衡阳雁去：大雁向衡阳飞去 ②燕然未勒：功业未成 ③羌管：羌笛",ap:"这首词表现了将士们的英雄气概和艰苦生活，也暗含对朝廷不修武备的不满。"},
+{id:26,t:"水调歌头",a:"苏轼",d:"宋",g:"初中",tp:"词",c:"明月几时有？把酒问青天。不知天上宫阙，今夕是何年。我欲乘风归去，又恐琼楼玉宇，高处不胜寒。起舞弄清影，何似在人间。\n转朱阁，低绮户，照无眠。不应有恨，何事长向别时圆？人有悲欢离合，月有阴晴圆缺，此事古难全。但愿人长久，千里共婵娟。",tr:"明月是从什么时候开始有的？我端起酒杯遥问苍天。我想凭借着风力回到天上去，又担心美玉砌成的楼宇太高经受不住寒冷。人有悲欢离合的变迁，月有阴晴圆缺的转换，自古以来就很难周全。但愿人们岁岁平安，即使相隔千里也能共享这美好的月光。",n:"①把酒：端起酒杯 ②琼楼玉宇：指月中宫殿 ③婵娟：指月亮",ap:"'但愿人长久，千里共婵娟'是千古名句，表达了对天下人的美好祝愿。"},
+{id:27,t:"破阵子",a:"辛弃疾",d:"宋",g:"初中",tp:"词",c:"醉里挑灯看剑，梦回吹角连营。八百里分麾下炙，五十弦翻塞外声，沙场秋点兵。\n马作的卢飞快，弓如霹雳弦惊。了却君王天下事，赢得生前身后名。可怜白发生！",tr:"醉梦里挑亮油灯观看宝剑，梦中回到了响彻号角声的军营。把牛肉分给部下，让乐器奏起雄壮的军乐。一心想完成收复国土的大业，取得世代相传的美名。可惜已成了白发人！",n:"①八百里：牛名 ②麾下：部下 ③的卢：良马名",ap:"这首词通过对军旅生活的回忆，表达了词人渴望收复国土的壮志以及壮志难酬的悲愤。"},
+{id:28,t:"过零丁洋",a:"文天祥",d:"宋",g:"初中",tp:"诗",c:"辛苦遭逢起一经，干戈寥落四周星。\n山河破碎风飘絮，身世浮沉雨打萍。\n惶恐滩头说惶恐，零丁洋里叹零丁。\n人生自古谁无死？留取丹心照汗青。",tr:"回想我早年由科举入仕历尽辛苦，如今战火消歇已熬过了四个年头。国家危难如风中飞絮，自己一生坎坷如雨中浮萍。自古以来人终不免一死，倒不如留下一片赤诚忠心永远照耀史册。",n:"①一经：指科举考试 ②四周星：四年 ③汗青：史册",ap:"'人生自古谁无死，留取丹心照汗青'是千古名句，激励了无数后人。"},
+{id:29,t:"天净沙·秋思",a:"马致远",d:"元",g:"初中",tp:"曲",c:"枯藤老树昏鸦，小桥流水人家，古道西风瘦马。\n夕阳西下，断肠人在天涯。",tr:"枯萎的藤蔓缠绕着衰老的树木，黄昏时分乌鸦纷纷归巢。小桥流水旁边住着几户人家，荒凉的古道上秋风萧瑟一匹瘦马。夕阳缓缓向西落下，极度忧伤的旅人还漂泊在天涯。",n:"①天净沙：曲牌名 ②断肠：形容悲伤到极点",ap:"这首小令仅用28字就勾勒出一幅深秋旅人图，被誉为'秋思之祖'。"},
+{id:30,t:"行路难",a:"李白",d:"唐",g:"初中",tp:"诗",c:"金樽清酒斗十千，玉盘珍羞直万钱。\n停杯投箸不能食，拔剑四顾心茫然。\n欲渡黄河冰塞川，将登太行雪满山。\n闲来垂钓碧溪上，忽复乘舟梦日边。\n行路难，行路难，多歧路，今安在？\n长风破浪会有时，直挂云帆济沧海。",tr:"金杯里装着的清酒一斗价值十千，玉盘中盛着的美味佳肴价值万钱。放下酒杯扔下筷子不想吃了，拔出宝剑环顾四周心中一片茫然。总有一天会乘长风破万里浪，高挂着风帆渡过沧海。",n:"①樽：酒杯 ②箸：筷子 ③直：同'值'",ap:"'长风破浪会有时'成为千古名句，表达了诗人对未来充满信心。"},
+{id:31,t:"酬乐天扬州初逢席上见赠",a:"刘禹锡",d:"唐",g:"初中",tp:"诗",c:"巴山楚水凄凉地，二十三年弃置身。\n怀旧空吟闻笛赋，到乡翻似烂柯人。\n沉舟侧畔千帆过，病树前头万木春。\n今日听君歌一曲，暂凭杯酒长精神。",tr:"被贬到巴山楚水那些凄凉的地区，度过了二十三年遭受贬谪的岁月。沉舟侧畔有千帆驶过，病树前头是万木争春。",n:"①乐天：白居易 ②闻笛赋：指向秀的《思旧赋》 ③烂柯人：指王质",ap:"'沉舟侧畔千帆过，病树前头万木春'蕴含着新事物必将取代旧事物的深刻哲理。"},
+{id:32,t:"己亥杂诗",a:"龚自珍",d:"清",g:"初中",tp:"诗",c:"浩荡离愁白日斜，吟鞭东指即天涯。\n落红不是无情物，化作春泥更护花。",tr:"浩浩荡荡的离别愁绪向着日落西斜的远处延伸。飘落的花朵不是无情之物，它化作春天的泥土，还能培育出新花。",n:"①浩荡：广大深远 ②落红：落花",ap:"'落红不是无情物，化作春泥更护花'表达了诗人虽已辞官但仍心系国家的赤诚之心。"},
+{id:33,t:"使至塞上",a:"王维",d:"唐",g:"初中",tp:"诗",c:"单车欲问边，属国过居延。\n征蓬出汉塞，归雁入胡天。\n大漠孤烟直，长河落日圆。\n萧关逢候骑，都护在燕然。",tr:"浩瀚无边的沙漠中一缕烽烟直直升起，无尽的黄河上空一轮落日又大又圆。",n:"①单车：一辆车 ②征蓬：飘飞的蓬草 ③候骑：侦察骑兵",ap:"'大漠孤烟直，长河落日圆'被王国维赞为'千古壮观'的名句。"},
+{id:34,t:"钱塘湖春行",a:"白居易",d:"唐",g:"初中",tp:"诗",c:"孤山寺北贾亭西，水面初平云脚低。\n几处早莺争暖树，谁家新燕啄春泥。\n乱花渐欲迷人眼，浅草才能没马蹄。\n最爱湖东行不足，绿杨阴里白沙堤。",tr:"几只早出的黄莺争着飞上向阳的树，不知谁家新来的燕子正衔着春泥筑巢。各色花朵渐渐要迷住人的眼睛，浅浅的青草刚刚能够遮没马蹄。",n:"①钱塘湖：西湖 ②行不足：游赏不够",ap:"此诗以'早莺''新燕''乱花''浅草'等意象，描绘了一幅生机勃勃的西湖早春图。"},
+{id:35,t:"次北固山下",a:"王湾",d:"唐",g:"初中",tp:"诗",c:"客路青山外，行舟绿水前。\n潮平两岸阔，风正一帆悬。\n海日生残夜，江春入旧年。\n乡书何处达？归雁洛阳边。",tr:"夜幕还没有完全褪去，旭日已从海上升起，江南的春意仿佛提前来到旧年的岁末。",n:"①次：停泊 ②残夜：夜色将尽之时",ap:"'海日生残夜，江春入旧年'蕴含新事物必将取代旧事物的哲理。"},
+{id:36,t:"观沧海",a:"曹操",d:"东汉",g:"初中",tp:"诗",c:"东临碣石，以观沧海。\n水何澹澹，山岛竦峙。\n树木丛生，百草丰茂。\n秋风萧瑟，洪波涌起。\n日月之行，若出其中；\n星汉灿烂，若出其里。\n幸甚至哉，歌以咏志。",tr:"日月的运行好像是从这浩瀚的海洋中发出的，银河星光灿烂好像是从这浩瀚的海洋中产生出来的。",n:"①碣石：山名 ②澹澹：水波荡漾 ③竦峙：高耸挺立 ④星汉：银河",ap:"全诗气势磅礴，格调雄放，反映了诗人昂扬奋发的进取精神和统一天下的宏伟抱负。"},
+{id:37,t:"饮酒（其五）",a:"陶渊明",d:"东晋",g:"初中",tp:"诗",c:"结庐在人境，而无车马喧。\n问君何能尔？心远地自偏。\n采菊东篱下，悠然见南山。\n山气日夕佳，飞鸟相与还。\n此中有真意，欲辨已忘言。",tr:"在东边篱笆下采摘菊花，悠然间抬头看见南山。这里面蕴含着人生的真正意义，想要分辨清楚却已经忘了怎样用语言表达。",n:"①结庐：建造房屋 ②尔：如此 ③悠然：自得的样子",ap:"'采菊东篱下，悠然见南山'是千古名句，表达了诗人超脱世俗、淡泊宁静的人生态度。"},
+{id:38,t:"白雪歌送武判官归京",a:"岑参",d:"唐",g:"初中",tp:"诗",c:"北风卷地白草折，胡天八月即飞雪。\n忽如一夜春风来，千树万树梨花开。\n散入珠帘湿罗幕，狐裘不暖锦衾薄。\n将军角弓不得控，都护铁衣冷难着。\n瀚海阑干百丈冰，愁云惨淡万里凝。\n中军置酒饮归客，胡琴琵琶与羌笛。\n纷纷暮雪下辕门，风掣红旗冻不翻。\n轮台东门送君去，去时雪满天山路。\n山回路转不见君，雪上空留马行处。",tr:"忽然间仿佛一夜春风吹来，好像千树万树都开满了梨花。",n:"①白草：西北地区的一种草 ②梨花：比喻雪花 ③阑干：纵横交错",ap:"'忽如一夜春风来，千树万树梨花开'以春花喻冬雪，想象奇特，是千古名句。"},
+{id:39,t:"茅屋为秋风所破歌",a:"杜甫",d:"唐",g:"初中",tp:"诗",c:"八月秋高风怒号，卷我屋上三重茅。\n安得广厦千万间，大庇天下寒士俱欢颜！\n风雨不动安如山。\n呜呼！何时眼前突兀见此屋，吾庐独破受冻死亦足！",tr:"怎么才能得到千万间宽敞高大的房子，普遍地庇护天下间贫寒的读书人让他们开颜欢笑！",n:"①三重茅：几层茅草 ②布衾：布被子",ap:"'安得广厦千万间，大庇天下寒士俱欢颜'表达了诗人忧国忧民的博大胸怀。"},
+{id:40,t:"蒹葭",a:"佚名",d:"先秦",g:"初中",tp:"诗",c:"蒹葭苍苍，白露为霜。\n所谓伊人，在水一方。\n溯洄从之，道阻且长。\n溯游从之，宛在水中央。",tr:"大片的芦苇青苍苍，清晨的露水变成霜。我所思念的那个人，在水的那一方。",n:"①蒹葭：芦苇 ②伊人：那个人 ③溯洄：逆流而上",ap:"此诗意境空灵朦胧，'在水一方'成为表达美好追求的经典意象。"},
+{id:41,t:"关雎",a:"佚名",d:"先秦",g:"初中",tp:"诗",c:"关关雎鸠，在河之洲。\n窈窕淑女，君子好逑。\n参差荇菜，左右流之。\n窈窕淑女，寤寐求之。\n求之不得，寤寐思服。\n悠哉悠哉，辗转反侧。",tr:"关关和鸣的雎鸠，栖息在河中的小洲。美丽贤淑的女子，是君子心中的好配偶。",n:"①关关：鸟叫的声音 ②雎鸠：一种水鸟 ③窈窕淑女：美丽贤淑的女子",ap:"这是《诗经》的第一篇，也是中国文学史上第一首情诗，表达了对美好爱情的向往。"},
+{id:42,t:"木兰诗",a:"佚名",d:"北朝",g:"初中",tp:"诗",c:"唧唧复唧唧，木兰当户织。\n不闻机杼声，惟闻女叹息。\n问女何所思，问女何所忆。\n女亦无所思，女亦无所忆。\n昨夜见军帖，可汗大点兵。\n阿爷无大儿，木兰无长兄。\n愿为市鞍马，从此替爷征。",tr:"叹息声一声连着一声，木兰对着房门在织布。昨夜看见征兵的文书，可汗在举行大规模的抽丁。父亲没有成年的大儿子，木兰愿意代替父亲去出征。",n:"①可汗：古代对君主的尊称 ②军帖：征兵的文书 ③市：买",ap:"这是北朝乐府民歌的代表作，讲述了木兰女扮男装、代父从军的故事。"},
+{id:43,t:"陋室铭",a:"刘禹锡",d:"唐",g:"初中",tp:"文",c:"山不在高，有仙则名。水不在深，有龙则灵。斯是陋室，惟吾德馨。苔痕上阶绿，草色入帘青。谈笑有鸿儒，往来无白丁。可以调素琴，阅金经。无丝竹之乱耳，无案牍之劳形。南阳诸葛庐，西蜀子云亭。孔子云：何陋之有？",tr:"山不在于高有了神仙就出名，水不在于深有了龙就显得灵异。这是简陋的房子，只是我的品德好就不觉得简陋了。",n:"①名：出名 ②灵：灵验 ③馨：品德高尚 ④鸿儒：博学的人 ⑤白丁：没有功名的人",ap:"'山不在高，有仙则名'成为千古名言，表达了不慕荣利、保持高尚节操的愿望。"},
+{id:44,t:"爱莲说",a:"周敦颐",d:"宋",g:"初中",tp:"文",c:"水陆草木之花，可爱者甚蕃。晋陶渊明独爱菊。自李唐来，世人甚爱牡丹。予独爱莲之出淤泥而不染，濯清涟而不妖，中通外直，不蔓不枝，香远益清，亭亭净植，可远观而不可亵玩焉。",tr:"我唯独喜爱莲花从积存的淤泥中长出却不被污染，经过清水的洗涤却不显得妖艳。",n:"①蕃：多 ②濯：洗涤 ③妖：美丽而不端庄 ④亵玩：靠近玩弄",ap:"'出淤泥而不染'成为形容人品高洁的经典名句。"},
+{id:45,t:"记承天寺夜游",a:"苏轼",d:"宋",g:"初中",tp:"文",c:"元丰六年十月十二日夜，解衣欲睡，月色入户，欣然起行。念无与为乐者，遂至承天寺寻张怀民。怀民亦未寝，相与步于中庭。庭下如积水空明，水中藻荇交横，盖竹柏影也。何夜无月？何处无竹柏？但少闲人如吾两人者耳。",tr:"月光照在庭院里像积满的清水一样澄澈透明，水中的水草纵横交错，原来是竹子和柏树的影子。",n:"①元丰六年：公元1083年 ②相与：共同 ③空明：澄澈透明",ap:"'庭下如积水空明'是写月光的千古名句，表现了作者旷达乐观的人生态度。"},
+{id:46,t:"生于忧患死于安乐",a:"孟子",d:"先秦",g:"初中",tp:"文",c:"故天将降大任于是人也，必先苦其心志，劳其筋骨，饿其体肤，空乏其身，行拂乱其所为，所以动心忍性，曾益其所不能。",tr:"所以上天将要把重大责任降临到这个人身上，一定要先使他的内心痛苦，使他的筋骨劳累，使他经受饥饿之苦，用这些来使他的心惊动，使他的性格坚强起来，增加他所不具备的能力。",n:"①发：起，被任用 ②曾益：增加 ③拂：违背",ap:"论证了'生于忧患，死于安乐'的道理，千百年来给人以深刻的启示。"},
+{id:47,t:"桃花源记",a:"陶渊明",d:"东晋",g:"初中",tp:"文",c:"忽逢桃花林，夹岸数百步，中无杂树，芳草鲜美，落英缤纷。林尽水源，便得一山，山有小口，仿佛若有光。初极狭，才通人。复行数十步，豁然开朗。",tr:"忽然遇到一片桃花林，生长在溪水两岸，中间没有别的树，芳香的野草鲜艳美丽，落花纷纷。又走了几十步，突然变得开阔明亮了。",n:"①缘：沿着 ②落英：落花 ③俨然：整齐的样子 ④阡陌：田间小路",ap:"'桃花源'成为后世人们追求理想社会的代名词。"},
+{id:48,t:"岳阳楼记",a:"范仲淹",d:"宋",g:"初中",tp:"文",c:"予观夫巴陵胜状，在洞庭一湖。衔远山，吞长江，浩浩汤汤，横无际涯。不以物喜，不以己悲。先天下之忧而忧，后天下之乐而乐。",tr:"不因为外物好坏和自己得失而或喜或悲。在天下人忧愁之前先忧愁，在天下人快乐之后才快乐。",n:"①谪守：因罪贬谪 ②胜状：胜景 ③汤汤：水流大而急",ap:"'先天下之忧而忧，后天下之乐而乐'表达了政治抱负，成为千古名篇。"},
+{id:49,t:"醉翁亭记",a:"欧阳修",d:"宋",g:"初中",tp:"文",c:"环滁皆山也。醉翁之意不在酒，在乎山水之间也。山水之乐，得之心而寓之酒也。",tr:"环绕着滁州城的都是山。醉翁的情趣不在于喝酒，而在于山水之间。欣赏山水的乐趣，领会在心中，寄托在喝酒上。",n:"①蔚然：草木茂盛 ②翼然：像鸟张开翅膀 ③辄：就",ap:"'醉翁之意不在酒'成为广为流传的成语。"},
+{id:50,t:"满江红",a:"秋瑾",d:"清",g:"初中",tp:"词",c:"小住京华，早又是中秋佳节。身不得男儿列，心却比男儿烈！算平生肝胆，因人常热。俗子胸襟谁识我？英雄末路当磨折。",tr:"我虽不能成为男儿加入他们的行列，但我的心却比男儿还要刚烈！",n:"①京华：京城 ②蛾眉：女子 ③殊未屑：实在不甘心",ap:"表达了秋瑾不甘心做一个受封建礼教束缚的女子，渴望投身革命的英雄气概。"},
+{id:51,t:"相见欢",a:"李煜",d:"五代",g:"初中",tp:"词",c:"无言独上西楼，月如钩。寂寞梧桐深院锁清秋。\n剪不断，理还乱，是离愁。别是一般滋味在心头。",tr:"默默无言独自登上西楼。剪也剪不断，理也理不清，这就是离别的愁绪。",n:"①锁清秋：深院被秋色所笼罩 ②离愁：指去国之愁",ap:"'剪不断，理还乱'形象地描绘了愁绪的纷乱无绪，成为写愁的名句。"},
+{id:52,t:"江城子·密州出猎",a:"苏轼",d:"宋",g:"初中",tp:"词",c:"老夫聊发少年狂，左牵黄，右擎苍。会挽雕弓如满月，西北望，射天狼。",tr:"我姑且抒发一下少年的豪情壮志。一定会把雕弓拉得像满月一样，朝着西北方，射向天狼星。",n:"①牵黄：牵着黄犬 ②擎苍：托着苍鹰 ③天狼：星名，比喻西夏",ap:"'会挽雕弓如满月，西北望，射天狼'气势雄迈，令人振奋。"},
+{id:53,t:"南乡子",a:"辛弃疾",d:"宋",g:"初中",tp:"词",c:"何处望神州？满眼风光北固楼。千古兴亡多少事？悠悠。不尽长江滚滚流。\n年少万兜鍪，坐断东南战未休。天下英雄谁敌手？曹刘。生子当如孙仲谋。",tr:"从哪里可以眺望中原故土呢？天下英雄谁是孙权的敌手呢？只有曹操和刘备。生儿子就应当像孙权那样。",n:"①兜鍪：头盔，代指士兵 ②坐断：占据",ap:"借古讽今，表达了对南宋朝廷偏安江南的不满。"},
+{id:54,t:"山坡羊·潼关怀古",a:"张养浩",d:"元",g:"初中",tp:"曲",c:"峰峦如聚，波涛如怒，山河表里潼关路。\n望西都，意踌躇。\n伤心秦汉经行处，宫阙万间都做了土。\n兴，百姓苦；亡，百姓苦。",tr:"一朝兴起，百姓受苦；一朝灭亡，百姓也受苦。",n:"①表里：内外 ②西都：指长安 ③踌躇：感慨万千",ap:"'兴，百姓苦；亡，百姓苦'是千古名句，振聋发聩。"},
+{id:55,t:"鱼我所欲也",a:"孟子",d:"先秦",g:"初中",tp:"文",c:"鱼，我所欲也；熊掌，亦我所欲也。二者不可得兼，舍鱼而取熊掌者也。生，亦我所欲也；义，亦我所欲也。二者不可得兼，舍生而取义者也。",tr:"鱼是我所想要的，熊掌也是我所想要的，如果这两种东西不能同时得到，我就舍弃鱼而选取熊掌。生命是我所想要的，道义也是我所想要的，如果这两样东西不能同时得到，我就舍弃生命而选取道义。",n:"①得兼：同时得到 ②苟得：苟且偷生 ③辟：同'避'",ap:"'舍生取义'成为中华民族的传统美德。"},
+{id:56,t:"送东阳马生序",a:"宋濂",d:"明",g:"初中",tp:"文",c:"余幼时即嗜学。家贫，无从致书以观，每假借于藏书之家，手自笔录，计日以还。天大寒，砚冰坚，手指不可屈伸，弗之怠。",tr:"我小时候就特别喜欢读书。家里贫穷，没有办法买书来看，常常向有藏书的人家去借，亲手抄写。冬天非常寒冷，砚台里的墨水结成坚硬的冰，手指不能弯曲伸直，也不敢懈怠。",n:"①致：得到 ②假借：借 ③逾约：超过约定的期限",ap:"通过叙述自己年轻时求学的艰难经历，勉励年轻人珍惜良好的学习条件勤奋学习。"},
+{id:57,t:"蜀道难",a:"李白",d:"唐",g:"高中",tp:"诗",c:"噫吁嚱，危乎高哉！蜀道之难，难于上青天！上有六龙回日之高标，下有冲波逆折之回川。黄鹤之飞尚不得过，猿猱欲度愁攀援。",tr:"唉呀呀，多么高峻啊！蜀道的艰难比上青天还难！黄鹤的飞翔尚且不能飞过，猿猴想过去也发愁攀援。",n:"①噫吁嚱：惊叹声 ②六龙回日：传说太阳神驾车 ③巉岩：险峻的山岩",ap:"'蜀道之难，难于上青天'成为千古名句，充分体现了李白浪漫主义诗歌的特色。"},
+{id:58,t:"念奴娇·赤壁怀古",a:"苏轼",d:"宋",g:"高中",tp:"词",c:"大江东去，浪淘尽，千古风流人物。乱石穿空，惊涛拍岸，卷起千堆雪。羽扇纶巾，谈笑间，樯橹灰飞烟灭。",tr:"大江之水滚滚向东流去，淘尽了千古以来的风流人物。手持羽扇头戴纶巾，谈笑之间，敌军的战船已灰飞烟灭。",n:"①风流人物：杰出的人物 ②纶巾：青丝做的头巾 ③樯橹：代指战船",ap:"这是苏轼豪放词的代表作，也是宋词中的千古绝唱。"},
+{id:59,t:"永遇乐·京口北固亭怀古",a:"辛弃疾",d:"宋",g:"高中",tp:"词",c:"千古江山，英雄无觅孙仲谋处。想当年，金戈铁马，气吞万里如虎。\n凭谁问：廉颇老矣，尚能饭否？",tr:"千古江山依旧，再也找不到英雄孙权曾居住的地方。想当年，他率军北伐，金戈铁马，气吞万里如猛虎。有谁来问我：廉颇老了，还能吃饭吗？",n:"①寄奴：刘裕的小名 ②封狼居胥：建立功业 ③佛狸：北魏太武帝拓跋焘",ap:"借古讽今，表达了壮志难酬的悲愤和对国家命运的忧虑。"},
+{id:60,t:"声声慢",a:"李清照",d:"宋",g:"高中",tp:"词",c:"寻寻觅觅，冷冷清清，凄凄惨惨戚戚。乍暖还寒时候，最难将息。三杯两盏淡酒，怎敌他晚来风急！雁过也，正伤心，却是旧时相识。\n满地黄花堆积，憔悴损，如今有谁堪摘？守着窗儿，独自怎生得黑！梧桐更兼细雨，到黄昏点点滴滴。这次第，怎一个愁字了得！",tr:"苦苦地寻寻觅觅，却只见冷冷清清，怎不让人凄惨悲戚。三杯两盏淡酒，怎么能抵挡住晚来的寒风？满地堆积着黄花，憔悴枯损，如今有谁堪摘？守着窗户独自一人怎么熬到天黑！梧桐更兼细雨，到黄昏时分还在点点滴滴。这种情形怎么能用一个愁字来概括！",n:"①将息：调养休息 ②次第：情形 ③怎生得黑：怎么熬到天黑",ap:"'寻寻觅觅，冷冷清清，凄凄惨惨戚戚'连用十四个叠字，开创了词的先河，被誉为千古绝唱。"},
+{id:61,t:"回乡偶书",a:"贺知章",d:"唐",g:"小学",tp:"诗",c:"少小离家老大回，乡音无改鬓毛衰。\n儿童相见不相识，笑问客从何处来。",tr:"年少时离开家乡年老才回来，说话的口音没变但鬓发已稀疏斑白。家乡的儿童见了我都不认识，笑着问我这位客人是从哪里来。",n:"①少小：年轻的时候 ②鬓毛：鬓角的头发 ③衰：稀疏斑白",ap:"这首诗表达了诗人久客异乡、暮年归故里的复杂情感，语言朴实自然又饱含深情。"},
+{id:62,t:"赠汪伦",a:"李白",d:"唐",g:"小学",tp:"诗",c:"李白乘舟将欲行，忽闻岸上踏歌声。\n桃花潭水深千尺，不及汪伦送我情。",tr:"李白坐上小船刚要出发，忽然听到岸上传来踏歌的声音。桃花潭的水虽然有千尺深，也比不上汪伦送我的情谊深啊。",n:"①踏歌：一边用脚打节拍一边唱歌",ap:"以潭水之深喻友情之深，是千古传诵的名篇。"},
+{id:63,t:"赋得古原草送别",a:"白居易",d:"唐",g:"小学",tp:"诗",c:"离离原上草，一岁一枯荣。\n野火烧不尽，春风吹又生。\n远芳侵古道，晴翠接荒城。\n又送王孙去，萋萋满别情。",tr:"茂盛的原野上的野草，每年枯萎一次又繁荣一次。不管烈火怎样焚烧也不能把它烧尽，等到来年春风一吹它又会重新生长。远处的芳草蔓延到古老的道路上，阳光下的绿草连接着荒芜的城池。又一次送别友人离去，茂密的野草也充满了离别的深情。",n:"①离离：草木茂盛的样子 ②王孙：指友人 ③萋萋：草木茂盛的样子",ap:"'野火烧不尽，春风吹又生'是千古名句，表现了生命力的顽强。"},
+{id:64,t:"宿建德江",a:"孟浩然",d:"唐",g:"小学",tp:"诗",c:"移舟泊烟渚，日暮客愁新。\n野旷天低树，江清月近人。",tr:"把船停泊在烟雾弥漫的沙洲旁，日落后游子心中涌起新的愁绪。原野空旷天幕低垂仿佛贴近了树木，江水清澈明月似乎与人更亲近了。",n:"①烟渚：烟雾弥漫的小洲",ap:"此诗写旅途中的愁思，情景交融，意境深远。"},
+{id:65,t:"鹿柴",a:"王维",d:"唐",g:"小学",tp:"诗",c:"空山不见人，但闻人语响。\n返景入深林，复照青苔上。",tr:"幽静的山谷里看不见人，只能听到人说话的声音。落日的余光射入幽深的树林，又映照在青苔之上。",n:"①鹿柴：地名 ②返景：夕阳返照的光",ap:"以动衬静，描绘出山林的幽静之美，是王维山水诗的代表作之一。"},
+{id:66,t:"九月九日忆山东兄弟",a:"王维",d:"唐",g:"小学",tp:"诗",c:"独在异乡为异客，每逢佳节倍思亲。\n遥知兄弟登高处，遍插茱萸少一人。",tr:"一个人独自在他乡做异乡之客，每到佳节就加倍思念亲人。远远想到兄弟们今天登上高处，都插上了茱萸却发现少了我一人。",n:"①茱萸：一种有香气的植物，古人重阳节插茱萸避邪",ap:"'每逢佳节倍思亲'成为表达思念亲人的千古名句。"},
+{id:67,t:"望洞庭",a:"刘禹锡",d:"唐",g:"小学",tp:"诗",c:"湖光秋月两相和，潭面无风镜未磨。\n遥望洞庭山水翠，白银盘里一青螺。",tr:"洞庭湖的湖水和秋天的月亮交相辉映，湖面上没有风就像一面没有磨过的镜子。远望洞庭湖中的君山和湖水一片青翠，好像白银盘子里放着一颗小巧玲珑的青螺。",n:"①洞庭：洞庭湖 ②青螺：指洞庭湖中的君山",ap:"运用巧妙的比喻，把洞庭湖的美景描绘得栩栩如生。"},
+{id:68,t:"饮湖上初晴后雨",a:"苏轼",d:"宋",g:"小学",tp:"诗",c:"水光潋滟晴方好，山色空蒙雨亦奇。\n欲把西湖比西子，淡妆浓抹总相宜。",tr:"晴天时西湖水面波光粼粼十分美好，雨天时山色迷蒙也显得奇妙奇特。如果把西湖比作美女西施，那么无论浓妆还是淡抹都是恰到好处的。",n:"①潋滟：波光闪动的样子 ②西子：西施，古代四大美女之一",ap:"'欲把西湖比西子，淡妆浓抹总相宜'是描写西湖最著名的一句诗。"},
+{id:69,t:"晓出净慈寺送林子方",a:"杨万里",d:"宋",g:"小学",tp:"诗",c:"毕竟西湖六月中，风光不与四时同。\n接天莲叶无穷碧，映日荷花别样红。",tr:"到底是六月里的西湖啊，风光和其他季节都不一样。碧绿的莲叶连接天际，荷花开得格外红艳。",n:"①净慈寺：杭州西湖边的一座寺庙 ②林子方：作者的朋友",ap:"'接天莲叶无穷碧，映日荷花别样红'是描写西湖荷花的千古名句。"},
+{id:70,t:"题西林壁",a:"苏轼",d:"宋",g:"小学",tp:"诗",c:"横看成岭侧成峰，远近高低各不同。\n不识庐山真面目，只缘身在此山中。",tr:"从正面看庐山是连绵的山岭从侧面看是高耸的山峰，远看近看高低看各不相同。之所以认不清庐山的真正面貌只因为自己就在这座山中。",n:"①西林壁：题写在西林寺墙壁上的诗",ap:"'不识庐山真面目，只缘身在此山中'蕴含深刻的哲理，被广泛引用。"},
+{id:71,t:"泊船瓜洲",a:"王安石",d:"宋",g:"小学",tp:"诗",c:"京口瓜洲一水间，钟山只隔数重山。\n春风又绿江南岸，明月何时照我还？",tr:"京口和瓜洲之间只隔着一条长江，钟山也只是隔着几重青山而已。春风又吹绿了江南两岸，明月什么时候才能照耀着我回到家乡呢？",n:"①瓜洲：地名 ②绿：动词，吹绿的意思",ap:"'春风又绿江南岸'中的'绿'字经过反复推敲而成名，是炼字的经典范例。"},
+{id:72,t:"元日",a:"王安石",d:"宋",g:"小学",tp:"诗",c:"爆竹声中一岁除，春风送暖入屠苏。\n千门万户曈曈日，总把新桃换旧符。",tr:"爆竹声中旧的一年已经过去温暖的春风吹来了新年人们欢畅地喝着屠苏酒。初升的太阳照耀着千家万户家家都用新桃符换下旧桃符。",n:"①屠苏：古代一种药酒 ②曈曈：太阳初升明亮的样子",ap:"描写春节热闹欢乐的景象充满喜庆气氛。"},
+{id:73,t:"书湖阴先生壁",a:"王安石",d:"宋",g:"小学",tp:"诗",c:"茅檐长扫净无苔，花木成畦手自栽。\n一水护田将绿绕，两山排闼送青来。",tr:"茅屋的檐下经常打扫干净没有长满青苔花木整齐排列都是亲手栽种的。一条溪流护卫着田地将绿色的庄稼环绕两座大山推开门把苍翠的山色送到眼前。",n:"①畦：田垄 ②排闼：推开门",ap:"后两句运用拟人手法赋予山水以人的感情生动活泼。"},
+{id:74,t:"石灰吟",a:"于谦",d:"明",g:"小学",tp:"诗",c:"千锤万凿出深山，烈火焚烧若等闲。\n粉骨碎身浑不怕，要留清白在人间。",tr:"石头只有经过多次撞击才能从山上开采出来它把烈火焚烧看成平平常常的事。即使粉身碎骨全都不惧怕甘愿把一身清白留在人世间。",n:"①等闲：平常 ②浑：全、都",ap:"借石灰自咏表达了诗人不怕牺牲的高尚品格和坚贞不屈的精神。"},
+{id:75,t:"竹石",a:"郑燮",d:"清",g:"小学",tp:"诗",c:"咬定青山不放松，立根原在破岩中。\n千磨万击还坚劲，任尔东西南北风。",tr:"紧紧咬住青山毫不放松竹根原本就扎在破裂的岩石之中。经受千万次磨炼依然坚韧挺拔任凭东西南北风的吹打。",n:"①咬定：比喻根扎得结实 ②尔：你",ap:"着力表现了竹子那顽强而又执着的品质借物言志。"},
+{id:76,t:"己亥杂诗",a:"龚自珍",d:"清",g:"小学",tp:"诗",c:"浩荡离愁白日斜，吟鞭东指即天涯。\n落红不是无情物，化作春泥更护花。",tr:"浩浩荡荡的离别愁绪向着日落西斜的远处延伸飘落的花朵不是无情之物它化作春天的泥土还能培育出新花。",n:"①浩荡：广大深远 ②落红：落花",ap:"表达了诗人虽已辞官但仍心系国家的赤诚之心。"},
+{id:77,t:"长相思·山一程",a:"纳兰性德",d:"清",g:"小学",tp:"词",c:"山一程，水一程，身向榆关那畔行，夜深千帐灯。\n风一更，雪一更，聒碎乡心梦不成，故园无此声。",tr:"翻过了一座座山趟过了一条条河流我向着榆关的方向前进夜色深沉营帐中亮起了无数盏灯火。外面刮了一更的风下了一更的雪吵得我无法入睡故乡哪有这样嘈杂的声音啊。",n:"①榆关：山海关 ②更：时间单位一夜分五更",ap:"描写了将士们在行军途中对故乡的深切思念情感真挚动人。"},
+{id:78,t:"七步诗",a:"曹植",d:"魏晋",g:"小学",tp:"诗",c:"煮豆燃豆萁，豆在釜中泣。\n本是同根生，相煎何太急？",tr:"锅里煮着豆子豆秸在锅底下燃烧豆子在锅中哭泣。我们本来是同一根生长出来的为什么要这样急迫地互相伤害呢？",n:"①釜：锅 ②萁：豆秸",ap:"传说曹丕逼曹植在七步之内作诗否则就要杀他曹植便作了这首诗。"},
+{id:79,t:"凉州词",a:"王翰",d:"唐",g:"小学",tp:"诗",c:"葡萄美酒夜光杯，欲饮琵琶马上催。\n醉卧沙场君莫笑，古来征战几人回？",tr:"精美的葡萄美酒装在夜光杯里正在准备畅饮的时候马背上传来催促出征的琵琶声。如果醉倒在战场上请你不要笑话自古以来的征战能有几个人活着回来呢？",n:"①夜光杯：用白玉制成的酒杯 ②琵琶：乐器",ap:"表现出将士们豪放开朗的性格和视死如归的勇气。"},
+{id:80,t:"凉州词",a:"王之涣",d:"唐",g:"小学",tp:"诗",c:"黄河远上白云间，一片孤城万仞山。\n羌笛何须怨杨柳，春风不度玉门关。",tr:"黄河远远流向白云之间一片孤城耸立在万丈高山之中。羌笛何必吹奏《折杨柳》来埋怨春光迟不到呢原来春风根本吹不过玉门关。",n:"①万仞：形容极高 ②羌笛：少数民族乐器",ap:"写出了边疆的荒凉和戍边将士的思乡之情意境雄浑苍凉。"},
+{id:81,t:"芙蓉楼送辛渐",a:"王昌龄",d:"唐",g:"小学",tp:"诗",c:"寒雨连江夜入吴，平明送客楚山孤。\n洛阳亲友如相问，一片冰心在玉壶。",tr:"迷蒙的烟雨笼罩着吴地江天清晨送别好友只觉得楚山格外孤单。洛阳的亲友若问起我的情况就告诉他们我的心像玉壶中的冰一样纯洁无瑕。",n:"①芙蓉楼：原名西北楼在今江苏省镇江市 ②冰心：比喻心地纯洁",ap:"'一片冰心在玉壶'表明自己光明磊落的品格和高洁的情操。"},
+{id:82,t:"别董大",a:"高适",d:"唐",g:"小学",tp:"诗",c:"千里黄云白日曛，北风吹雁雪纷纷。\n莫愁前路无知己，天下谁人不识君。",tr:"满天阴云太阳暗淡下来北风吹着大雁大雪纷飞。不要担心前方的道路上没有知心朋友天下又有谁不认识你呢？",n:"①曛：昏暗的样子 ②君：对人的尊称",ap:"'莫愁前路无知己天下谁人不识君'是送别名句充满乐观向上的精神。"},
+{id:83,t:"泊秦淮",a:"杜牧",d:"唐",g:"初中",tp:"诗",c:"烟笼寒水月笼沙，夜泊秦淮近酒家。\n商女不知亡国恨，隔江犹唱后庭花。",tr:"轻薄的烟雾笼罩着寒水月光笼罩着沙滩夜晚停泊在秦淮河靠近酒家的地方。卖唱的歌女不知道什么是亡国的悲哀隔着河还在唱着《玉树后庭花》。",n:"①秦淮：秦淮河 ②商女：卖唱的歌女 ③后庭花：歌曲名",ap:"借古讽今讽刺那些沉溺于歌舞升平而不知国之将亡的人。"},
+{id:84,t:"夜雨寄北",a:"李商隐",d:"唐",g:"初中",tp:"诗",c:"君问归期未有期，巴山夜雨涨秋池。\n何当共剪西窗烛，却话巴山夜雨时。",tr:"你问我什么时候回去我还没有确定的日期巴山一带的秋雨涨满了池塘。什么时候我们能够一起在西窗下剪烛夜谈那时我再告诉你今晚我在巴山听雨的心情。",n:"①巴山：指四川东部一带的山",ap:"想象将来团聚的情景来表达此刻思念之情构思巧妙含蓄委婉。"},
+{id:85,t:"无题",a:"李商隐",d:"唐",g:"初中",tp:"诗",c:"相见时难别亦难，东风无力百花残。\n春蚕到死丝方尽，蜡炬成灰泪始干。",tr:"相见很难分别也很难东风无力百花凋零凋谢。春蚕直到死丝才会吐完蜡烛烧成灰泪才流干。",n:"①丝：谐音'思' ②蜡炬：蜡烛",ap:"'春蚕到死丝方尽蜡炬成灰泪始干'表达了至死不渝的爱情誓言感人至深。"},
+{id:86,t:"相见欢·林花谢了春红",a:"李煜",d:"五代",g:"初中",tp:"词",c:"林花谢了春红，太匆匆。无奈朝来寒雨晚来风。\n胭脂泪，留人醉，几时重。自是人生长恨水长东。",tr:"林间的花儿已经凋谢春天的景色匆匆逝去无可奈何早晨遭受风雨的摧残傍晚又遭风吹。带着胭脂的泪水像要留住人的醉意什么时候才能重逢呢？人生本来就是充满遗憾的就像那向东流的江水永不停息。",n:"①谢：凋谢 ②胭脂泪：形容花瓣上的露珠像带着胭脂的眼泪",ap:"通过惜花抒发人生的失意和痛苦意境优美哀伤。"},
+{id:87,t:"浪淘沙令·帘外雨潺潺",a:"李煜",d:"五代",g:"初中",tp:"词",c:"帘外雨潺潺，春意阑罗衾不耐五更寒。\n梦里不知身是客，一晌贪欢。\n独自莫凭栏无限江山，别时容易见时难。\n流水落花春去也天上人间。",tr:"帘外传来潺潺雨声春天的景象即将消逝丝绸被子挡不住五更时的寒冷。梦中忘记了自己是被囚的俘虏还贪恋着片刻的欢乐。不要独自靠在高楼上眺望那无限美好的江山离别时容易再见时太难了。过去的美好生活就像落花随水流去再也回不去了。",n:"①潺潺：流水声 ②阑：残尽 ③一晌：一会儿",ap:"这是李煜亡国入宋后的代表作抒发了深沉的亡国之痛和故国之思。"},
+{id:88,t:"虞美人·春花秋月何时了",a:"李煜",d:"五代",g:"初中",tp:"词",c:"春花秋月何时了往事知多少。\n小楼昨夜又故国不堪回首月明中。\n雕栏玉砌应犹在只是朱颜改。\n问君能有几多愁恰似一江春水向东流。",tr:"一年的花开月圆什么时候才能结束往事又能知道多少呢。昨夜小楼又吹起了春风想起故国真是不忍心回首月色下的故国。精雕细刻的栏杆和玉石砌成的台阶应该还在只是曾经的主人已经改变了。问我能有多少忧愁呢就像那一江滔滔不绝的春水流向东方。",n:"①雕栏玉砌：华丽的宫殿建筑 ②朱颜：指人的容颜",ap:"'问君能有几多愁恰似一江春水向东流'是千古传诵的名句以水喻愁形象生动。"},
+{id:89,t:"扬州慢·淮左名都",a:"姜夔",d:"宋",g:"高中",tp:"词",c:"淮左名都竹西佳处解鞍少驻初程。\n过春风十里尽荠麦青青。\n自胡马窥江去后废池乔木，犹厌言兵。\n渐黄昏清角吹寒，都在空城。",tr:"淮水东边著名的都市扬州是风景优美的好地方我解下马鞍在这里短暂停留。走过当年繁华的十里长街如今只见荠麦青青一片萧条自从金兵南侵之后只剩下废弃的池塘和高大的树木它们似乎还厌恶谈论战争。渐渐到了黄昏凄清的号角在寒风中响起整个城市显得更加空旷寂寥。",n:"①淮左：淮河东边 ②竹西：亭名 ③胡马：指金兵",ap:"这是一首感时伤乱之作通过对扬州劫后景象的描写寄托了深沉的家国之痛。"},
+{id:90,t:"菩萨蛮·书江西造口壁",a:"辛弃疾",d:"宋",g:"高中",tp:"词",c:"郁孤台下清江水，中间多少行人泪。\n西北望长安，可怜无数山。\n青山遮不住，毕竟东流去。\n江晚正愁余，山深闻鹧鸪。",tr:"郁孤台下这赣江的水不知道有多少行人的眼泪在其中。向西北眺望长安可惜无数青山遮挡了视线。但青山挡不住江水终究会向东流去。傍晚时分我正满怀愁绪忽然听到深山中传来鹧鸪鸟的叫声。",n:"①郁孤台：地名 ②鹧鸪：一种鸟叫声听起来像'行不得也哥哥'",ap:"此词借水怨山抒发了作者对中原沦陷的悲痛和对国家统一的渴望。"}];
+
+// ========== 全局设置（硬编码，所有人可见） ==========
+const GS={
+  "siteName": "云际古诗文",
+  "siteSlogan": "中小学必背古诗文全收录 · 原文译文注释赏析一站通",
+  "siteVersion": "2.0",
+  "adminPwd": "5418811",
+  "footerCopyright": "© 2026 云际古诗文 · 中小学必背古诗文学习平台",
+  "footerDisclaimer": "本站所有古诗文内容仅供学习交流使用，版权归原作者及出版社所有",
+  "footerHosting": "本站已接入360企业安全云，网站域名由Git全球开发者联盟以及Biying静态托管",
+  "footerEmail": "huangjiahaijun@outlook.com",
+  "navShowHome": true,
+  "navShowList": true,
+  "navShowFav": true,
+  "navShowDaily": true,
+  "navShowCommunity": true,
+  "announcement": "本站已更新3.1版本，关闭1.9以下版本，停止对2.45版本网站的后续维护和更新工作。",
+  "announcementAutoShow": true,
+  "homeShowSearch": true,
+  "homeShowDaily": true,
+  "homeShowPoets": true,
+  "defaultGrade": "全部",
+  "defaultType": "全部",
+  "poemShowViews": true,
+  "poemShowFavBtn": true,
+  "poemShowTags": true,
+  "dailyAutoView": true,
+  "communityEnabled": true,
+  "communityNeedLogin": true,
+  "registerEnabled": true,
+  "registerMinPwd": 1,
+  "adminEntryVisible": 0.1,
+  "themeBg1": "#1a1b3a",
+  "themeBg2": "#22244d",
+  "themeGold": "#f0b90b",
+  "themeCyan": "#00d4ff",
+  "enableVisitorLog": true,
+  "enableBannedIP": true,
+  "enableBannedUser": true,
+  "siteClosed": false,
+  "siteCloseMsg": "网站维护中，请稍后再访问",
+  "welcomeMsg": ""
+};
+// 从localStorage读取本地覆盖设置
+if(localStorage.getItem('gushi_announcement')){
+  GS.announcement=localStorage.getItem('gushi_announcement');
+}
+if(localStorage.getItem('gushi_announcementAutoShow')!==null){
+  GS.announcementAutoShow=localStorage.getItem('gushi_announcementAutoShow')==='1';
+}
+// 读取所有checkbox类设置
+['navShowHome','navShowList','navShowFav','navShowDaily','navShowCommunity','homeShowSearch','homeShowDaily','homeShowPoets','poemShowViews','poemShowFavBtn','poemShowTags','dailyAutoView','communityEnabled','communityNeedLogin','registerEnabled','enableVisitorLog','enableBannedIP','enableBannedUser','siteClosed'].forEach(function(k){
+  var v=localStorage.getItem('gushi_'+k);
+  if(v!==null) GS[k]=(v==='1');
+});
+
+// ========== 渲染静态HTML元素（导航栏/页脚） ==========
+function renderStaticElements(){
+  // 导航栏网站名
+  var ns=document.getElementById('navSiteName');if(ns)ns.textContent=GS.siteName;
+  // 桌面导航
+  var nd=document.getElementById('navDesktop');if(nd){
+    nd.innerHTML=
+      (GS.navShowHome?'<a onclick="showPage(\'home\')" class="cursor-pointer hover:text-yellow-400 transition">首页</a>':'')+
+      (GS.navShowList?'<a onclick="showPage(\'list\')" class="cursor-pointer hover:text-yellow-400 transition">全部诗文</a>':'')+
+      (GS.navShowFav?'<a onclick="checkLogin(\'favorites\')" class="cursor-pointer hover:text-yellow-400 transition" id="navFav">我的收藏</a>':'')+
+      (GS.navShowDaily?'<a onclick="showPage(\'daily\')" class="cursor-pointer hover:text-yellow-400 transition">每日推荐</a>':'')+
+      (GS.navShowCommunity?'<a onclick="checkLogin(\'community\')" class="cursor-pointer hover:text-yellow-400 transition">社区</a>':'');
+  }
+  // 移动端导航
+  var nm=document.getElementById('navMobile');if(nm){
+    nm.innerHTML=
+      (GS.navShowHome?'<a onclick="showPage(\'home\');closeMobile()" class="py-2 px-3 rounded hover:bg-white/5 cursor-pointer">首页</a>':'')+
+      (GS.navShowList?'<a onclick="showPage(\'list\');closeMobile()" class="py-2 px-3 rounded hover:bg-white/5 cursor-pointer">全部诗文</a>':'')+
+      (GS.navShowFav?'<a onclick="checkLogin(\'favorites\');closeMobile()" class="py-2 px-3 rounded hover:bg-white/5 cursor-pointer">我的收藏</a>':'')+
+      (GS.navShowDaily?'<a onclick="showPage(\'daily\');closeMobile()" class="py-2 px-3 rounded hover:bg-white/5 cursor-pointer">每日推荐</a>':'')+
+      (GS.navShowCommunity?'<a onclick="checkLogin(\'community\');closeMobile()" class="py-2 px-3 rounded hover:bg-white/5 cursor-pointer">社区</a>':'');
+  }
+  // 页脚
+  var fc=document.getElementById('footerCopyright');if(fc)fc.textContent=GS.footerCopyright;
+  var fd=document.getElementById('footerDisclaimer');if(fd)fd.textContent=GS.footerDisclaimer;
+  var fh=document.getElementById('footerHosting');if(fh)fh.textContent=GS.footerHosting;
+  var fe=document.getElementById('footerEmailLink');if(fe){fe.textContent=GS.footerEmail;fe.href='mailto:'+GS.footerEmail;}
+  // 后台入口
+  var ae=document.getElementById('adminEntryBtn');if(ae){ae.style.opacity=GS.adminEntryVisible;ae.setAttribute('data-opacity',GS.adminEntryVisible);
+    ae.onmouseover=function(){this.style.opacity='1'};ae.onmouseout=function(){this.style.opacity=this.getAttribute('data-opacity')};}
+}
+
+// ========== 状态管理 ==========
+let poems=[...D];
+let currentPage='home';
+let filterGrade='全部';
+let filterType='全部';
+let searchQuery='';
+let adminLoggedIn=false;
+let adminTab='overview';
+let favIds=JSON.parse(localStorage.getItem('gushi_fav')||'[]');
+let viewCounts=JSON.parse(localStorage.getItem('gushi_views')||'{}');
+let searchCount=parseInt(localStorage.getItem('gushi_search_count')||'0');
+let siteVisits=parseInt(localStorage.getItem('gushi_visits')||'0');
+let visitLog=JSON.parse(localStorage.getItem('gushi_visit_log')||'[]');
+let bannedIPs=JSON.parse(localStorage.getItem('gushi_banned_ip')||'[]');
+let bannedUsers=JSON.parse(localStorage.getItem('gushi_banned_users')||'[]');
+let adminLogs=JSON.parse(localStorage.getItem('gushi_admin_log')||'[]');
+let modifiedStats=JSON.parse(localStorage.getItem('gushi_modified_stats')||'{}');
+let customPoems=JSON.parse(localStorage.getItem('gushi_custom_poems')||'[]');
+if(customPoems.length>0)poems=poems.concat(customPoems);
+
+// 账号系统
+let users=JSON.parse(localStorage.getItem('gushi_users')||'[]');
+let currentUser=JSON.parse(sessionStorage.getItem('gushi_current_user')||'null');
+
+// 初始化
+siteVisits++;
+localStorage.setItem('gushi_visits',siteVisits);
+let today=new Date().toISOString().slice(0,10);
+let todayLog=visitLog.find(v=>v.date===today);
+if(todayLog)todayLog.count++;else visitLog.push({date:today,count:1});
+localStorage.setItem('gushi_visit_log',JSON.stringify(visitLog));
+
+// 渲染用户区域
+function renderUserArea(){
+  let ua=document.getElementById('userArea'), mua=document.getElementById('mobileUserArea');
+  if(!currentUser){
+    let html=`<button onclick="showPage('login')" class="btn-g px-3 py-1.5 text-xs rounded-lg">登录</button>
+    <button onclick="showPage('register')" class="px-3 py-1.5 text-xs rounded-lg border border-white/20 hover:bg-white/5 transition">注册</button>`;
+    if(ua)ua.innerHTML=html;
+    if(mua)mua.innerHTML=html;
+  }else{
+    let html=`<span class="text-yellow-400 cursor-pointer hover:underline" onclick="showUserCenter()">👤 ${currentUser.name}</span><button onclick="doLogout()" class="px-3 py-1.5 text-xs rounded-lg border border-white/20 hover:bg-white/5 transition">退出</button>`;
+    if(ua)ua.innerHTML=html;
+    if(mua)mua.innerHTML=html;
+  }
+}
+function checkLogin(page){
+  if(!currentUser){openModal(`<div class="p-8 text-center"><div class="text-3xl mb-3">🔒</div><h3 class="text-lg font-bold t-gold mb-2">需要登录</h3><p class="text-gray-400 text-sm mb-4">请先登录后再查看${page==='favorites'?'收藏记录':'此页面'}~</p><button onclick="closeModal();showPage('login')" class="btn-g px-6 py-2 text-sm">去登录</button></div>`)}
+  else showPage(page);
+}
+
+// ========== 工具函数 ==========
+function saveFav(){localStorage.setItem('gushi_fav',JSON.stringify(favIds))}
+function saveViews(){localStorage.setItem('gushi_views',JSON.stringify(viewCounts))}
+function saveCustom(){localStorage.setItem('gushi_custom_poems',JSON.stringify(customPoems))}
+function addLog(action){adminLogs.unshift({time:new Date().toLocaleString(),action});localStorage.setItem('gushi_admin_log',JSON.stringify(adminLogs.slice(0,200)))}
+function toggleMobile(){document.getElementById('mobileMenu').classList.toggle('hidden')}
+function closeMobile(){document.getElementById('mobileMenu').classList.add('hidden')}
+function closeModal(){document.getElementById('modal').classList.add('hidden');document.getElementById('modal').classList.remove('flex')}
+function openModal(html){document.getElementById('modalBody').innerHTML=html;document.getElementById('modal').classList.remove('hidden');document.getElementById('modal').classList.add('flex')}
+function getStats(){
+  let totalViews=0;Object.values(viewCounts).forEach(v=>totalViews+=v);
+  let s={totalPoems:poems.length,totalViews,totalFavs:favIds.length,totalSearches:searchCount,todayVisits:todayLog?todayLog.count:1,totalVisits:siteVisits,bannedIPs:bannedIPs.length,customPoems:customPoems.length};
+  if(modifiedStats.totalPoems!==undefined)s.totalPoems=modifiedStats.totalPoems;
+  if(modifiedStats.totalViews!==undefined)s.totalViews=modifiedStats.totalViews;
+  if(modifiedStats.totalFavs!==undefined)s.totalFavs=modifiedStats.totalFavs;
+  if(modifiedStats.totalSearches!==undefined)s.totalSearches=modifiedStats.totalSearches;
+  if(modifiedStats.todayVisits!==undefined)s.todayVisits=modifiedStats.todayVisits;
+  if(modifiedStats.totalVisits!==undefined)s.totalVisits=modifiedStats.totalVisits;
+  return s;
+}
+function resetRealStats(){localStorage.removeItem('gushi_modified_stats');modifiedStats={};addLog('恢复真实数据')}
+
+// ========== 页面渲染 ==========
+function showPage(page){
+  currentPage=page;
+  const app=document.getElementById('app');
+  app.innerHTML='';
+  app.className='max-w-7xl mx-auto px-4 py-6 pb-20 page-enter';
+  renderUserArea();
+  switch(page){
+    case 'home':renderHome();break;
+    case 'list':renderList();break;
+    case 'favorites':if(!currentUser){checkLogin('favorites');return;}renderFavorites();break;
+    case 'daily':renderDaily();break;
+    case 'community':if(!GS.communityEnabled){showPage('home');return;}if(GS.communityNeedLogin&&!currentUser){checkLogin('community');return;}renderCommunity();break;
+    case 'login':renderLogin();break;
+    case 'register':if(!GS.registerEnabled){openModal(`<div class="p-8 text-center"><div class="text-3xl mb-3">🚫</div><h3 class="text-lg font-bold text-red-400 mb-2">注册已关闭</h3><p class="text-gray-400 text-sm mb-4">管理员已关闭新用户注册</p><button onclick="closeModal();showPage('login')" class="btn-g px-6 py-2 text-sm">返回登录</button></div>`);return;}renderRegister();break;
+    case 'user-center':renderUserCenter();break;
+    case 'admin-login':renderAdminLogin();break;
+    case 'admin':renderAdmin();break;
+  }
+}
+
+// 首页
+function renderHome(){
+  const app=document.getElementById('app');
+  // 按诗人分类精选
+  const poets=[
+    {name:'李白',works:poems.filter(p=>p.a==='李白')},
+    {name:'杜甫',works:poems.filter(p=>p.a==='杜甫')},
+    {name:'苏轼',works:poems.filter(p=>p.a==='苏轼')},
+    {name:'王维',works:poems.filter(p=>p.a==='王维')},
+  ].filter(x=>x.works.length>0);
+  let dailyIdx=new Date().getDate()%poems.length;
+  let daily=poems[dailyIdx];
+  app.innerHTML=`
+  <div class="text-center py-10 mb-6">
+    <h1 class="text-4xl md:text-5xl font-bold t-gold mb-4">${GS.siteName}</h1>
+    <p class="text-gray-400 text-lg">${GS.siteSlogan}</p>
+    ${GS.homeShowSearch?`<div class="mt-5 max-w-md mx-auto flex gap-2">
+      <input id="homeSearch" type="text" placeholder="搜索诗名、作者、内容..." class="flex-1 px-4 py-2.5 rounded-xl text-sm" onkeydown="if(event.key==='Enter'){doSearch(this.value)}">
+      <button onclick="doSearch(document.getElementById('homeSearch').value)" class="btn-g px-5 py-2.5 rounded-xl text-sm">搜索</button>
+    </div>`:''}
+  </div>
+  ${GS.homeShowDaily?`<div class="mb-8">
+    <div class="flex items-center justify-between mb-4">
+      <h2 class="text-xl font-bold t-gold">📜 每日推荐</h2>
+      <span class="text-xs text-gray-500">${new Date().toLocaleDateString()}</span>
+    </div>
+    <div class="glass p-6 cursor-pointer card-h" onclick="showPoem(${daily.id})">
+      <div class="flex justify-between items-start mb-3">
+        <div><h3 class="text-xl font-bold text-yellow-400">${daily.t}</h3><span class="text-sm text-gray-400">${daily.d}·${daily.a}</span></div>
+        <span class="text-xs px-2 py-1 rounded-full bg-yellow-500/10 text-yellow-400 border border-yellow-500/20">${daily.g}·${daily.tp}</span>
+      </div>
+      <p class="text-gray-300 leading-relaxed whitespace-pre-line">${daily.c.slice(0,80)}${daily.c.length>80?'...':''}</p>
+    </div>
+  </div>`:''}
+  ${GS.homeShowPoets?`<div class="mb-8">
+    <div class="flex items-center justify-between mb-4">
+      <h2 class="text-xl font-bold t-gold">✨ 精选诗人作品</h2>
+      <a onclick="showPage('list')" class="text-sm text-yellow-400 cursor-pointer hover:underline">查看全部 →</a>
+    </div>
+    <div class="space-y-6">
+      ${poets.map(pt=>{
+        return`<div><div class="flex items-center gap-2 mb-3"><span class="text-lg">🖋️</span><h3 class="font-bold text-cyan-400">${pt.name}</h3></div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-${Math.min(pt.works.length,3)} gap-3">
+          ${pt.works.slice(0,3).map(p=>`<div class="poem-card cursor-pointer" onclick="showPoem(${p.id})">
+            <div class="flex justify-between items-center mb-2"><h3 class="font-bold text-yellow-400">${p.t}</h3><span class="text-xs text-gray-500">${p.d}</span></div>
+            <p class="text-sm text-gray-400 line-clamp-2">${p.c.replace(/\n/g,' ').slice(0,50)}...</p>
+            <div class="mt-2 flex gap-2"><span class="text-xs px-2 py-0.5 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20">${p.g}</span><span class="text-xs px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">${p.tp}</span></div>
+          </div>`).join('')}
+        </div>${pt.works.length>3?`<p class="text-right mt-2"><a onclick="filterAuthor('${pt.name}');showPage('list')" class="text-xs text-yellow-400 hover:underline cursor-pointer">查看${pt.name}更多作品 →</a></p>`:''}</div>`;
+      }).join('')}
+    </div>
+  </div>`:''}`;
+}
+// 按作者筛选
+let filterAuthorName='';
+function filterAuthor(name){searchQuery='';filterGrade='全部';filterType='全部';filterAuthorName=name}
+
+// 全部列表
+
+// 全部列表
+function renderList(){
+  const app=document.getElementById('app');
+  let filtered=poems.filter(p=>{
+    if(filterGrade!=='全部'&&p.g!==filterGrade)return false;
+    if(filterType!=='全部'&&p.tp!==filterType)return false;
+    if(filterAuthorName&&p.a!==filterAuthorName)return false;
+    if(searchQuery&&!p.t.includes(searchQuery)&&!p.a.includes(searchQuery)&&!p.c.includes(searchQuery))return false;
+    return true;
+  });
+  app.innerHTML=`
+  <div class="mb-6">
+    <h1 class="text-2xl font-bold t-gold mb-4">📚 ${filterAuthorName?'「'+filterAuthorName+'」的作品':(searchQuery?'"'+searchQuery+'"的搜索结果':'全部诗文')}</h1>
+    ${filterAuthorName?'<button onclick="filterAuthorName=\'\';renderList()" class="text-sm text-gray-400 hover:text-yellow-400 mb-3 cursor-pointer">← 返回全部诗文</button>':''}
+    <div class="flex flex-wrap gap-2 mb-4">
+      <input type="text" placeholder="搜索..." value="${searchQuery}" class="w-48 px-3 py-2 rounded-lg text-sm" onkeydown="if(event.key==='Enter'){searchQuery=this.value;filterAuthorName='';renderList()}" oninput="searchQuery=this.value">
+      ${['全部','小学','初中','高中'].map(g=>`<span class="tag-p ${filterGrade===g?'active':''}" onclick="filterGrade='${g}';renderList()">${g}</span>`).join('')}
+      ${['全部','诗','词','曲','文'].map(t=>`<span class="tag-p ${filterType===t?'active':''}" onclick="filterType='${t}';renderList()">${t}</span>`).join('')}
+    </div>
+    <p class="text-sm text-gray-400">共 ${filtered.length} 篇</p>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+    ${filtered.map(p=>`<div class="poem-card cursor-pointer" onclick="showPoem(${p.id})">
+      <div class="flex justify-between items-center">
+        <h3 class="font-bold text-yellow-400">${p.t}</h3>
+        <div class="flex items-center gap-2">
+          ${GS.poemShowViews?`<span class="text-xs text-gray-500">${viewCounts[p.id]||0}次阅读</span>`:''}
+          ${GS.poemShowFavBtn?`<span onclick="event.stopPropagation();toggleFav(${p.id})" class="cursor-pointer text-lg">${favIds.includes(p.id)?'❤️':'🤍'}</span>`:''}
+        </div>
+      </div>
+      <span class="text-xs text-gray-400">${p.d}·${p.a}</span>
+      <p class="text-sm text-gray-400 mt-1 line-clamp-1">${p.c.replace(/\n/g,' ').slice(0,40)}...</p>
+      ${GS.poemShowTags?`<div class="mt-2 flex gap-2"><span class="text-xs px-2 py-0.5 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20">${p.g}</span><span class="text-xs px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">${p.tp}</span></div>`:''}
+    </div>`).join('')}
+  </div>`;
+}
+
+// 收藏页
+function renderFavorites(){
+  if(!currentUser){checkLogin('favorites');return}
+  let myF=getMyFavs();favIds=myF;
+  const app=document.getElementById('app');
+  let favPoems=poems.filter(p=>myF.includes(p.id));
+  app.innerHTML=`
+  <h1 class="text-2xl font-bold t-gold mb-4">❤️ 我的收藏</h1>
+    <p class="text-sm text-gray-400 mb-4">已收藏 ${myF.length} 篇诗文</p>
+    ${favPoems.length===0?'<p class="text-gray-400 text-center py-12">还没有收藏任何诗文，快去浏览添加吧！</p>':`
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+      ${favPoems.map(p=>`<div class="poem-card cursor-pointer" onclick="showPoem(${p.id})">
+        <div class="flex justify-between items-center"><h3 class="font-bold text-yellow-400">${p.t}</h3><span onclick="event.stopPropagation();toggleFav(${p.id});renderFavorites()" class="cursor-pointer text-lg">❤️</span></div>
+        <span class="text-xs text-gray-400">${p.d}·${p.a}</span>
+        <p class="text-sm text-gray-400 mt-1">${p.c.replace(/\n/g,' ').slice(0,40)}...</p>
+      </div>`).join('')}
+    </div>`}`;
+}
+
+// 登录页
+function renderLogin(){
+  const app=document.getElementById('app');
+  app.innerHTML=`<div class="max-w-md mx-auto mt-16"><div class="glass p-8 text-center"><div class="text-5xl mb-4">📖</div>
+    <h2 class="text-2xl font-bold t-gold mb-6">欢迎回来</h2>
+    <div class="grid gap-3 text-left"><div><label class="text-xs text-gray-400 ml-1">邮箱</label><input id="loginEmail" type="email" placeholder="请输入邮箱" class="mt-1 px-4 py-2.5 rounded-xl"></div>
+    <div><label class="text-xs text-gray-400 ml-1">密码</label><input id="loginPwd" type="password" placeholder="请输入密码" class="mt-1 px-4 py-2.5 rounded-xl" onkeydown="if(event.key==='Enter')doUserLogin()"></div></div>
+    <button onclick="doUserLogin()" class="btn-g w-full py-2.5 rounded-xl mt-2 text-sm">登录</button>
+    <p id="loginErr" class="text-red-400 text-xs hidden"></p>
+    <p class="text-gray-500 text-sm mt-4">还没有账号？<a onclick="showPage('register')" class="text-yellow-400 hover:underline cursor-pointer">立即注册</a></p>
+  </div></div>`;
+}
+function doUserLogin(){
+  let email=document.getElementById('loginEmail').value.trim();
+  let pwd=document.getElementById('loginPwd').value;
+  let errEl=document.getElementById('loginErr');
+  if(!email||!pwd){errEl.textContent='请填写完整信息';errEl.classList.remove('hidden');return}
+  if(bannedUsers.includes(email)){errEl.textContent='此账号已被封禁';errEl.classList.remove('hidden');return}
+  let u=users.find(x=>x.email===email);
+  if(!u||u.pwd!==pwd){errEl.textContent='邮箱或密码错误';errEl.classList.remove('hidden');return}
+  currentUser=u;sessionStorage.setItem('gushi_current_user',JSON.stringify(u));
+  errEl.classList.add('hidden');favIds=getMyFavs();
+  showPage('home');
+}
+
+// 注册页
+function renderRegister(){
+  const app=document.getElementById('app');
+  app.innerHTML=`<div class="max-w-md mx-auto mt-10"><div class="glass p-8 text-center"><div class="text-5xl mb-3">✨</div>
+    <h2 class="text-2xl font-bold t-gold mb-4">创建账号</h2>
+    <div class="grid gap-3 text-left">
+      <div><label class="text-xs text-gray-400 ml-1">昵称 *</label><input id="regName" placeholder="你的昵称" class="mt-1 px-4 py-2.5 rounded-xl"></div>
+      <div><label class="text-xs text-gray-400 ml-1">邮箱 *</label><input id="regEmail" type="email" placeholder="用于登录" class="mt-1 px-4 py-2.5 rounded-xl"></div>
+      <div><label class="text-xs text-gray-400 ml-1">密码 *（至少6位）</label><input id="regPwd" type="password" placeholder="设置密码" class="mt-1 px-4 py-2.5 rounded-xl"></div>
+      <div><label class="text-xs text-gray-400 ml-1">确认密码</label><input id="regPwd2" type="password" placeholder="再次输入密码" class="mt-1 px-4 py-2.5 rounded-xl" onkeydown="if(event.key==='Enter')doRegister()"></div>
+    </div>
+    <button onclick="doRegister()" class="btn-g w-full py-2.5 rounded-xl mt-3 text-sm">注册</button>
+    <p id="regErr" class="text-red-400 text-xs hidden mt-2"></p>
+    <p class="text-gray-500 text-sm mt-4">已有账号？<a onclick="showPage('login')" class="text-yellow-400 hover:underline cursor-pointer">去登录</a></p>
+  </div></div>`;
+}
+function doRegister(){
+  let name=document.getElementById('regName').value.trim();
+  let email=document.getElementById('regEmail').value.trim().toLowerCase();
+  let pwd=document.getElementById('regPwd').value;
+  let pwd2=document.getElementById('regPwd2').value;
+  let errEl=document.getElementById('regErr');
+  if(!name||!email||!pwd){errEl.textContent='请填写完整信息';errEl.classList.remove('hidden');return}
+  if(pwd.length<GS.registerMinPwd){errEl.textContent='密码至少'+GS.registerMinPwd+'位';errEl.classList.remove('hidden');return}
+  if(pwd!==pwd2){errEl.textContent='两次密码不一致';errEl.classList.remove('hidden');return}
+  if(!email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)){errEl.textContent='邮箱格式不正确';errEl.classList.remove('hidden');return}
+  if(users.find(x=>x.email===email)){errEl.textContent='该邮箱已被注册';errEl.classList.remove('hidden');return}
+  let nu={id:Date.now(),name,email,pwd,regTime:new Date().toLocaleString()};
+  users.push(nu);localStorage.setItem('gushi_users',JSON.stringify(users));
+  currentUser=nu;sessionStorage.setItem('gushi_current_user',JSON.stringify(nu));
+  errEl.classList.add('hidden');favIds=[];
+  openModal(`<div class="p-8 text-center"><div class="text-4xl mb-3">🎉</div><h3 class="text-lg font-bold t-gold mb-2">注册成功！</h3><p class="text-gray-400 text-sm mb-4">欢迎加入云际古诗文，${name}</p><button onclick="closeModal();showPage('home')" class="btn-g px-6 py-2 text-sm">开始学习</button></div>`);
+}
+
+// 用户中心
+function renderUserCenter(){
+  if(!currentUser){showPage('login');return}
+  let myF=getMyFavs();
+  let myViews={};poems.forEach(p=>{let c=viewCounts[p.id]||0;if(c>0)myViews[p.t]=c});
+  let sortedViews=Object.entries(myViews).sort((a,b)=>b[1]-a[1]).slice(0,10);
+  const app=document.getElementById('app');
+  app.innerHTML=`<div class="max-w-2xl mx-auto">
+  <div class="glass p-6 mb-4">
+    <div class="flex items-center gap-4 mb-4">
+      <div class="w-16 h-16 rounded-full bg-gradient-to-br from-yellow-500 to-orange-500 flex items-center justify-center text-2xl cursor-pointer hover:scale-110 transition" onclick="showAvatarPicker()">${currentUser.avatar||currentUser.name[0]}</div>
+      <div><h2 class="text-xl font-bold t-gold">${currentUser.name}</h2><p class="text-sm text-gray-400">${currentUser.email} · 注册于 ${currentUser.regTime}</p></div>
+    </div>
+    <div class="grid grid-cols-3 gap-3 text-center">
+      <div class="bg-white/5 rounded-xl p-3"><div class="text-2xl font-bold text-yellow-400">${myF.length}</div><div class="text-xs text-gray-400">我的收藏</div></div>
+      <div class="bg-white/5 rounded-xl p-3"><div class="text-2xl font-bold text-cyan-400">${sortedViews.length}</div><div class="text-xs text-gray-400">阅读过的诗文</div></div>
+      <div class="bg-white/5 rounded-xl p-3"><div class="text-2xl font-bold text-purple-400">${currentUser.mySearch||0}</div><div class="text-xs text-gray-400">我的搜索</div></div>
+    </div>
+  </div>
+  <div class="glass p-4 mb-4"><h3 class="text-sm font-bold text-yellow-400 mb-3">⚙️ 账号设置</h3>
+    <div class="space-y-3">
+      <div class="flex justify-between items-center py-2 border-b border-white/5">
+        <div><span class="text-gray-300">头像</span></div>
+        <button onclick="showAvatarPicker()" class="text-sm text-yellow-400 hover:underline">更换头像</button>
+      </div>
+      <div class="flex justify-between items-center py-2 border-b border-white/5">
+        <div><span class="text-gray-300">用户名</span><span class="text-gray-500 text-xs ml-2">（当前：${currentUser.name}）</span></div>
+        <button onclick="showChangeName()" class="text-sm text-yellow-400 hover:underline">修改</button>
+      </div>
+      <div class="flex justify-between items-center py-2 border-b border-white/5">
+        <div><span class="text-gray-300">密码</span></div>
+        <button onclick="showChangePwd()" class="text-sm text-yellow-400 hover:underline">修改密码</button>
+      </div>
+      <div class="flex justify-between items-center py-2 border-b border-white/5">
+        <div><span class="text-gray-300">邮箱</span><span class="text-gray-500 text-xs ml-2">（当前：${currentUser.email}）</span></div>
+        <button onclick="showChangeEmail()" class="text-sm text-yellow-400 hover:underline">改绑</button>
+      </div>
+    </div>
+  </div>
+  <div class="glass p-4 mb-4"><h3 class="text-sm font-bold text-yellow-400 mb-3">💬 反馈与建议</h3>
+    <textarea id="feedbackText" placeholder="遇到Bug或有好的建议？请告诉我们..." class="w-full h-24 mb-2"></textarea>
+    <button onclick="submitFeedback()" class="btn-g text-sm px-4 py-2">提交反馈</button>
+    <p id="feedbackMsg" class="text-sm mt-2 hidden"></p>
+  </div>
+  <div class="glass p-4 mb-4"><h3 class="text-sm font-bold text-yellow-400 mb-3">❤️ 我的收藏 (${myF.length})</h3>
+    ${myF.length===0?'<p class="text-gray-500 text-sm text-center py-4">暂无收藏</p>':`<div class="space-y-2">${myF.slice(0,10).map(fid=>{let p=poems.find(x=>x.id===fid);return p?`<div class="flex justify-between items-center py-2 border-b border-white/5"><span class="text-gray-300 cursor-pointer hover:text-yellow-400" onclick="showPoem(${p.id})">${p.t}</span><span class="text-gray-500 text-xs">${p.d}·${p.a}</span></div>`:''}).join('')}</div>`}
+  </div>
+  <div class="glass p-4 mb-4"><h3 class="text-sm font-bold text-yellow-400 mb-3">📖 阅读记录（TOP10）</h3>
+    ${sortedViews.length===0?'<p class="text-gray-500 text-sm text-center py-4">暂无阅读记录</p>':`<div class="space-y-2">${sortedViews.map(([t,c])=>`<div class="flex justify-between items-center py-2 border-b border-white/5"><span class="text-gray-300">${t}</span><span class="text-yellow-400 text-sm">${c}次</span></div>`).join('')}</div>`}
+  </div>
+  <div class="flex gap-3"><button onclick="doLogout()" class="px-6 py-2 rounded-lg text-sm border border-white/20 hover:bg-white/05 transition w-full">退出登录</button></div></div>`;
+}
+function showAvatarPicker(){
+  const emojis=['😀','😎','🤓','😇','🥳','🤩','😊','🤠','🥸','🧐','😺','🦊','🐻','🐼','🐨','🦁','🐯','🐮','🐷','🐸','🐵','🐔','🐧','🐦','🦆','🦅','🦉','🦋','🐌','🐚','🐞','🦀','🦞','🦐','🐙','🦑','🐬','🐳','🦈','🐊','🐅','🐆','🦓','🐘','🦏','🐪','🐫','🦒','🦘','🐃','🐂','🐄','🐎','🐖','🐏','🐑','🦙','🐐','🦌','🐕','🐩','🐈','🐓','🦃','🦚','🦜','🦢','🦩','🐇','🦝','🦨','🦡','🦦','🦥','🐁','🐀','🐿️'];
+  openModal(`<div class="p-4"><h3 class="text-lg font-bold t-gold mb-3">选择头像</h3><div class="grid grid-cols-8 gap-2 max-h-64 overflow-y-auto">${emojis.map(e=>`<div onclick="setAvatar('${e}')" class="w-8 h-8 flex items-center justify-center cursor-pointer hover:bg-white/10 rounded text-lg">${e}</div>`).join('')}</div></div>`);
+}
+function setAvatar(e){
+  currentUser.avatar=e;
+  saveCurrentUser();
+  closeModal();
+  renderUserCenter();
+}
+function showChangeName(){
+  openModal(`<div class="p-6"><h3 class="text-lg font-bold t-gold mb-3">修改用户名</h3><input id="newName" type="text" placeholder="请输入新用户名" class="w-full mb-3"><p id="nameErr" class="text-red-400 text-xs hidden"></p><div class="flex gap-2"><button onclick="closeModal()" class="flex-1 py-2 border border-white/20 rounded-lg text-sm">取消</button><button onclick="changeName()" class="flex-1 btn-g py-2 text-sm">确认</button></div></div>`);
+}
+function changeName(){
+  let newName=document.getElementById('newName').value.trim();
+  let err=document.getElementById('nameErr');
+  if(!newName){err.textContent='用户名不能为空';err.classList.remove('hidden');return}
+  if(newName===currentUser.name){err.textContent='新用户名不能与当前相同';err.classList.remove('hidden');return}
+  if(users.find(u=>u.name===newName)){err.textContent='该用户名已被使用';err.classList.remove('hidden');return}
+  currentUser.name=newName;
+  saveCurrentUser();
+  closeModal();
+  renderUserCenter();
+}
+function showChangePwd(){
+  openModal(`<div class="p-6"><h3 class="text-lg font-bold t-gold mb-3">修改密码</h3><input id="oldPwd" type="password" placeholder="当前密码" class="w-full mb-2"><input id="newPwd" type="password" placeholder="新密码（至少6位）" class="w-full mb-2"><input id="confirmPwd" type="password" placeholder="确认新密码" class="w-full mb-3"><p id="pwdErr" class="text-red-400 text-xs hidden"></p><div class="flex gap-2"><button onclick="closeModal()" class="flex-1 py-2 border border-white/20 rounded-lg text-sm">取消</button><button onclick="changePwd()" class="flex-1 btn-g py-2 text-sm">确认</button></div></div>`);
+}
+function changePwd(){
+  let oldP=document.getElementById('oldPwd').value;
+  let newP=document.getElementById('newPwd').value;
+  let confirmP=document.getElementById('confirmPwd').value;
+  let err=document.getElementById('pwdErr');
+  if(oldP!==currentUser.pwd){err.textContent='当前密码错误';err.classList.remove('hidden');return}
+  if(newP.length<6){err.textContent='新密码至少6位';err.classList.remove('hidden');return}
+  if(newP!==confirmP){err.textContent='两次密码不一致';err.classList.remove('hidden');return}
+  currentUser.pwd=newP;
+  saveCurrentUser();
+  closeModal();
+  openModal(`<div class="p-6 text-center"><div class="text-3xl mb-2">✅</div><p class="text-gray-300">密码修改成功</p><button onclick="closeModal()" class="btn-g mt-4 px-6 py-2 text-sm">好的</button></div>`);
+}
+function showChangeEmail(){
+  openModal(`<div class="p-6"><h3 class="text-lg font-bold t-gold mb-3">改绑邮箱</h3><input id="newEmail" type="email" placeholder="新邮箱地址" class="w-full mb-2"><input id="emailPwd" type="password" placeholder="请输入密码确认" class="w-full mb-3"><p id="emailErr" class="text-red-400 text-xs hidden"></p><div class="flex gap-2"><button onclick="closeModal()" class="flex-1 py-2 border border-white/20 rounded-lg text-sm">取消</button><button onclick="changeEmail()" class="flex-1 btn-g py-2 text-sm">确认</button></div></div>`);
+}
+function changeEmail(){
+  let newE=document.getElementById('newEmail').value.trim();
+  let pwd=document.getElementById('emailPwd').value;
+  let err=document.getElementById('emailErr');
+  if(!newE||!newE.includes('@')){err.textContent='请输入有效邮箱';err.classList.remove('hidden');return}
+  if(pwd!==currentUser.pwd){err.textContent='密码错误';err.classList.remove('hidden');return}
+  if(users.find(u=>u.email===newE)){err.textContent='该邮箱已被注册';err.classList.remove('hidden');return}
+  let oldEmail=currentUser.email;
+  currentUser.email=newE;
+  saveCurrentUser();
+  let oldFav=localStorage.getItem('gushi_fav_'+oldEmail);
+  if(oldFav){localStorage.setItem('gushi_fav_'+newE,oldFav);localStorage.removeItem('gushi_fav_'+oldEmail)}
+  closeModal();
+  renderUserCenter();
+}
+function submitFeedback(){
+  let text=document.getElementById('feedbackText').value.trim();
+  let msg=document.getElementById('feedbackMsg');
+  if(!text){msg.textContent='请输入反馈内容';msg.className='text-red-400 text-sm mt-2';return}
+  let feedbacks=JSON.parse(localStorage.getItem('gushi_feedbacks')||'[]');
+  feedbacks.push({user:currentUser.name,email:currentUser.email,content:text,time:new Date().toLocaleString()});
+  localStorage.setItem('gushi_feedbacks',JSON.stringify(feedbacks));
+  document.getElementById('feedbackText').value='';
+  msg.textContent='✅ 感谢您的反馈！我们会认真对待';msg.className='text-green-400 text-sm mt-2';
+}
+function saveCurrentUser(){
+  sessionStorage.setItem('gushi_current_user',JSON.stringify(currentUser));
+  let idx=users.findIndex(u=>u.email===currentUser.email);
+  if(idx>=0){users[idx]=currentUser;localStorage.setItem('gushi_users',JSON.stringify(users))}
+}
+
+// 退出登录
+function doLogout(){currentUser=null;sessionStorage.removeItem('gushi_current_user');favIds=[];showPage('home')}
+// 显示用户中心
+function showUserCenter(){showPage('user-center')}
+
+// 每日推荐
+function renderDaily(){
+  const app=document.getElementById('app');
+  let d=new Date();
+  let idx=(d.getFullYear()*366+d.getMonth()*31+d.getDate())%poems.length;
+  let p=poems[idx];
+  if(GS.dailyAutoView){viewCounts[p.id]=(viewCounts[p.id]||0)+1;saveViews();}
+  app.innerHTML=`
+  <h1 class="text-2xl font-bold t-gold mb-4">🌅 每日推荐</h1>
+  <p class="text-sm text-gray-400 mb-6">${d.toLocaleDateString()} 今日推荐</p>
+  <div class="glass p-8">
+    <div class="text-center mb-6">
+      <h2 class="text-3xl font-bold text-yellow-400 mb-2">${p.t}</h2>
+      <span class="text-gray-400">${p.d}·${p.a}</span>
+    </div>
+    <div class="text-center text-lg leading-loose mb-6 whitespace-pre-line text-gray-200">${p.c}</div>
+    <div class="border-t border-white/10 pt-4 mt-4">
+      <h4 class="text-yellow-400 mb-2">📝 译文</h4>
+      <p class="text-gray-300 text-sm leading-relaxed">${p.tr}</p>
+    </div>
+    ${p.n?`<div class="border-t border-white/10 pt-4 mt-4"><h4 class="text-yellow-400 mb-2">📌 注释</h4><p class="text-gray-400 text-sm">${p.n}</p></div>`:''}
+    ${p.ap?`<div class="border-t border-white/10 pt-4 mt-4"><h4 class="text-yellow-400 mb-2">💡 赏析</h4><p class="text-gray-400 text-sm leading-relaxed">${p.ap}</p></div>`:''}
+    <div class="mt-6 text-center">
+      <button onclick="toggleFav(${p.id})" class="btn-g px-6 py-2 text-sm">${favIds.includes(p.id)?'取消收藏':'收藏此篇'}</button>
+    </div>
+  </div>`;
+}
+
+// 社区
+function renderCommunity(){
+  if(!currentUser){showPage('login');return}
+  let posts=JSON.parse(localStorage.getItem('gushi_community')||'[]');
+  const app=document.getElementById('app');
+  app.innerHTML=`
+  <div class="flex justify-between items-center mb-4">
+    <h1 class="text-2xl font-bold t-gold">💬 学习社区</h1>
+    <button onclick="showNewPost()" class="btn-g px-4 py-2 text-sm">+ 发帖</button>
+  </div>
+  <p class="text-sm text-gray-400 mb-4">欢迎来到学习社区，大家可以在这里交流古诗文学习心得。</p>
+  <div id="postsList" class="space-y-4">
+    ${posts.length===0?'<div class="glass p-8 text-center text-gray-500">暂无帖子，快来发布第一个吧！</div>':posts.map((p,i)=>renderPostItem(p,i)).join('')}
+  </div>`;
+}
+function renderPostItem(post,idx){
+  let timeAgo=getTimeAgo(post.time);
+  let isMine=currentUser&&post.author===currentUser.name;
+  return`<div class="glass p-4">
+    <div class="flex justify-between items-start mb-2">
+      <div class="flex items-center gap-2">
+        <div class="w-8 h-8 rounded-full bg-gradient-to-br from-yellow-500 to-orange-500 flex items-center justify-center text-sm font-bold">${(post.avatar||post.author[0])}</div>
+        <div><span class="font-bold text-yellow-400">${post.author}</span><span class="text-xs text-gray-500 ml-2">${timeAgo}</span></div>
+      </div>
+      ${isMine?`<button onclick="deletePost(${idx})" class="text-xs text-red-400 hover:underline">删除</button>`:''}
+    </div>
+    <p class="text-gray-300 text-sm leading-relaxed mb-3">${post.content}</p>
+    <div class="flex items-center gap-3 text-sm">
+      <button onclick="showReplyInput(${idx})" class="text-gray-400 hover:text-yellow-400">💬 回复(${post.replies?post.replies.length:0})</button>
+    </div>
+    <div id="replyBox${idx}" class="hidden mt-3">
+      <input id="replyInput${idx}" type="text" placeholder="写下你的回复..." class="w-full mb-2">
+      <button onclick="submitReply(${idx})" class="btn-g px-4 py-1 text-xs">发送</button>
+    </div>
+    ${post.replies&&post.replies.length>0?`<div class="mt-3 space-y-2 bg-black/20 rounded-lg p-3">${post.replies.slice(0,3).map(r=>`<div class="flex items-start gap-2"><span class="text-yellow-400 text-sm font-bold">${r.author}:</span><span class="text-gray-400 text-sm">${r.content}</span></div>`).join('')}</div>`:''}
+  </div>`;
+}
+function showNewPost(){
+  openModal(`<div class="p-6"><h3 class="text-lg font-bold t-gold mb-3">发布新帖</h3><textarea id="newPostContent" class="w-full h-32 mb-3" placeholder="分享你的学习心得..."></textarea><div class="flex gap-2"><button onclick="closeModal()" class="flex-1 py-2 border border-white/20 rounded-lg text-sm">取消</button><button onclick="submitPost()" class="flex-1 btn-g py-2 text-sm">发布</button></div></div>`);
+}
+function submitPost(){
+  let content=document.getElementById('newPostContent').value.trim();
+  if(!content)return;
+  let posts=JSON.parse(localStorage.getItem('gushi_community')||'[]');
+  posts.unshift({author:currentUser.name,avatar:currentUser.avatar||currentUser.name[0],content:content,time:Date.now(),replies:[]});
+  localStorage.setItem('gushi_community',JSON.stringify(posts));
+  closeModal();
+  renderCommunity();
+}
+function deletePost(idx){
+  if(!confirm('确定删除这条帖子？'))return;
+  let posts=JSON.parse(localStorage.getItem('gushi_community')||'[]');
+  posts.splice(idx,1);
+  localStorage.setItem('gushi_community',JSON.stringify(posts));
+  renderCommunity();
+}
+function showReplyInput(idx){
+  document.getElementById('replyBox'+idx).classList.toggle('hidden');
+}
+function submitReply(idx){
+  let input=document.getElementById('replyInput'+idx);
+  let content=input.value.trim();
+  if(!content)return;
+  let posts=JSON.parse(localStorage.getItem('gushi_community')||'[]');
+  if(!posts[idx].replies)posts[idx].replies=[];
+  posts[idx].replies.push({author:currentUser.name,content:content});
+  localStorage.setItem('gushi_community',JSON.stringify(posts));
+  renderCommunity();
+}
+function getTimeAgo(timestamp){
+  let diff=Math.floor((Date.now()-timestamp)/1000);
+  if(diff<60)return '刚刚';
+  if(diff<3600)return Math.floor(diff/60)+'分钟前';
+  if(diff<86400)return Math.floor(diff/3600)+'小时前';
+  return Math.floor(diff/86400)+'天前';
+}
+
+// 诗文详情
+function showPoem(id){
+  let p=poems.find(x=>x.id===id);if(!p)return;
+  viewCounts[id]=(viewCounts[id]||0)+1;saveViews();
+  let myF=getMyFavs();
+  openModal(`
+  <div class="p-6">
+    <div class="flex justify-between items-start mb-4">
+      <div>
+        <h2 class="text-2xl font-bold text-yellow-400">${p.t}</h2>
+        <span class="text-gray-400">${p.d}·${p.a}</span>
+      </div>
+      <div class="flex items-center gap-3">
+        ${GS.poemShowViews?`<span class="text-xs text-gray-500">${viewCounts[id]||0}次阅读</span>`:''}
+        ${GS.poemShowFavBtn?`<span onclick="toggleFav(${p.id});showPoem(${p.id})" class="cursor-pointer text-xl">${currentUser&&myF.includes(p.id)?'❤️':'🤍'}</span>`:''}
+        <button onclick="closeModal()" class="text-gray-400 hover:text-white text-xl">&times;</button>
+      </div>
+    </div>
+    ${GS.poemShowTags?`<div class="flex gap-2 mb-4"><span class="text-xs px-2 py-0.5 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20">${p.g}</span><span class="text-xs px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/20">${p.tp}</span></div>`:''}
+    <div class="text-center text-lg leading-loose mb-6 whitespace-pre-line text-gray-200 bg-white/03 rounded-xl p-4">${p.c}</div>
+    <div class="border-t border-white/10 pt-4 mt-4">
+      <h4 class="text-yellow-400 mb-2 font-bold">📝 译文</h4>
+      <p class="text-gray-300 text-sm leading-relaxed">${p.tr}</p>
+    </div>
+    ${p.n?`<div class="border-t border-white/10 pt-4 mt-4"><h4 class="text-yellow-400 mb-2 font-bold">📌 注释</h4><p class="text-gray-400 text-sm">${p.n}</p></div>`:''}
+    ${p.ap?`<div class="border-t border-white/10 pt-4 mt-4"><h4 class="text-yellow-400 mb-2 font-bold">💡 赏析</h4><p class="text-gray-400 text-sm leading-relaxed">${p.ap}</p></div>`:''}
+  </div>`);
+}
+
+// 收藏切换（按用户）
+function getMyFavs(){if(!currentUser)return[];let uf=JSON.parse(localStorage.getItem('gushi_fav_'+currentUser.email)||'[]');return uf}
+function saveMyFav(arr){if(!currentUser)return;if(arr!==undefined)favIds=arr;localStorage.setItem('gushi_fav_'+currentUser.email,JSON.stringify(favIds))}
+function toggleFav(id){
+  if(!currentUser){openModal(`<div class="p-8 text-center"><div class="text-3xl mb-3">🔒</div><h3 class="text-lg font-bold t-gold mb-2">需要登录</h3><p class="text-gray-400 text-sm mb-4">请先登录后再收藏诗文~</p><button onclick="closeModal();showPage('login')" class="btn-g px-6 py-2 text-sm">去登录</button></div>`);return}
+  let myF=getMyFavs();
+  let idx=myF.indexOf(id);
+  if(idx>=0)myF.splice(idx,1);else myF.push(id);
+  localStorage.setItem('gushi_fav_'+currentUser.email,JSON.stringify(myF));favIds=myF;
+  if(currentPage==='list')renderList();
+  if(currentPage==='favorites')renderFavorites();
+}
+
+// 搜索
+function doSearch(q){
+  searchCount++;localStorage.setItem('gushi_search_count',searchCount);
+  searchQuery=q;filterGrade='全部';filterType='全部';
+  if(currentUser){currentUser.mySearch=(currentUser.mySearch||0)+1;saveCurrentUser()}
+  showPage('list');
+}
+
+// 管理员登录
+function renderAdminLogin(){
+  const app=document.getElementById('app');
+  if(adminLoggedIn){showPage('admin');return}
+  app.innerHTML=`
+  <div class="max-w-sm mx-auto mt-20">
+    <div class="glass p-8 text-center">
+      <div class="text-4xl mb-4">🔐</div>
+      <h2 class="text-xl font-bold t-gold mb-6">管理后台登录</h2>
+      <input id="adminPwd" type="password" placeholder="请输入管理员密码" class="mb-4 px-4 py-2.5 rounded-xl text-sm" onkeydown="if(event.key==='Enter')doAdminLogin()">
+      <button onclick="doAdminLogin()" class="btn-g w-full py-2.5 rounded-xl text-sm">登录</button>
+      <p id="loginErr" class="text-red-400 text-xs mt-3 hidden">密码错误</p>
+    </div>
+  </div>`;
+}
+function doAdminLogin(){
+  let pwd=document.getElementById('adminPwd').value;
+  if(pwd===GS.adminPwd){adminLoggedIn=true;addLog('管理员登录');showPage('admin')}
+  else{document.getElementById('loginErr').classList.remove('hidden')}
+}
+
+// 管理后台
+function renderAdmin(){
+  if(!adminLoggedIn){showPage('admin-login');return}
+  adminTab=adminTab||'overview';
+  const tabs=[{k:'overview',i:'📊',n:'概览'},{k:'charts',i:'📈',n:'统计图表'},{k:'poems',i:'📖',n:'诗文管理'},{k:'add',i:'➕',n:'添加诗文'},{k:'users',i:'👤',n:'用户管理'},{k:'announcement',i:'📢',n:'公告设置'},{k:'feedbacks',i:'💬',n:'反馈管理'},{k:'visitors',i:'👥',n:'访客记录'},{k:'banned',i:'🚫',n:'IP封禁'},{k:'settings',i:'⚙️',n:'全局设置'},{k:'logs',i:'📋',n:'操作日志'}];
+  const app=document.getElementById('app');
+  app.innerHTML=`
+  <div class="flex gap-6">
+    <div class="w-48 shrink-0 hidden md:block">
+      <h2 class="text-lg font-bold t-gold mb-4">管理后台</h2>
+      <div class="flex flex-col gap-1">
+        ${tabs.map(t=>`<a class="admin-tab ${adminTab===t.k?'active':''}" onclick="adminTab='${t.k}';renderAdmin()">${t.i} ${t.n}</a>`).join('')}
+        <a class="admin-tab text-red-400" onclick="adminLoggedIn=false;showPage('home')">🚪 退出</a>
+      </div>
+    </div>
+    <div class="flex-1 min-w-0">
+      <div class="md:hidden flex gap-2 mb-4 overflow-x-auto scrollbar-hide pb-2">
+        ${tabs.map(t=>`<span class="tag-p ${adminTab===t.k?'active':''} shrink-0" onclick="adminTab='${t.k}';renderAdmin()">${t.i} ${t.n}</span>`).join('')}
+        <span class="tag-p shrink-0 text-red-400" onclick="adminLoggedIn=false;showPage('home')">🚪 退出</span>
+      </div>
+      <div id="adminContent"></div>
+    </div>
+  </div>`;
+  renderAdminTab();
+}
+
+function renderAdminTab(){
+  const el=document.getElementById('adminContent');if(!el)return;
+  switch(adminTab){
+    case 'overview':renderOverview(el);break;
+    case 'charts':renderCharts(el);break;
+    case 'poems':renderPoemManage(el);break;
+    case 'add':renderAddPoem(el);break;
+    case 'users':renderUsers(el);break;
+    case 'announcement':renderAnnouncement(el);break;
+    case 'feedbacks':renderFeedbacks(el);break;
+    case 'visitors':renderVisitors(el);break;
+    case 'banned':renderBanned(el);break;
+    case 'settings':renderSettings(el);break;
+    case 'logs':renderLogs(el);break;
+  }
+}
+
+// 概览
+function renderOverview(el){
+  let s=getStats();
+  const cards=[
+    {l:'诗文总数',v:s.totalPoems,k:'totalPoems',i:'📖',c:'from-purple-500 to-pink-500'},
+    {l:'总阅读量',v:s.totalViews,k:'totalViews',i:'👁️',c:'from-blue-500 to-cyan-500'},
+    {l:'总收藏数',v:s.totalFavs,k:'totalFavs',i:'❤️',c:'from-red-500 to-orange-500'},
+    {l:'搜索次数',v:s.totalSearches,k:'totalSearches',i:'🔍',c:'from-green-500 to-teal-500'},
+    {l:'今日访问',v:s.todayVisits,k:'todayVisits',i:'📅',c:'from-yellow-500 to-amber-500'},
+    {l:'总访问量',v:s.totalVisits,k:'totalVisits',i:'📊',c:'from-indigo-500 to-violet-500'},
+    {l:'封禁IP数',v:s.bannedIPs,k:'bannedIPs',i:'🚫',c:'from-red-600 to-red-400'},
+    {l:'自定义诗文',v:s.customPoems,k:'customPoems',i:'✏️',c:'from-cyan-500 to-blue-500'}
+  ];
+  el.innerHTML=`
+  <h3 class="text-lg font-bold t-gold mb-4">📊 数据概览</h3>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+    ${cards.map(c=>`<div class="stat-card" onclick="editStat('${c.k}',${c.v})">
+      <div class="flex items-center gap-2 mb-2"><span class="text-xl">${c.i}</span><span class="text-xs text-gray-400">${c.l}</span></div>
+      <div class="text-2xl font-bold bg-gradient-to-r ${c.c} bg-clip-text text-transparent">${c.v.toLocaleString()}</div>
+    </div>`).join('')}
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div class="glass p-4"><h4 class="text-sm font-bold text-yellow-400 mb-3">最近阅读</h4>
+      ${Object.entries(viewCounts).sort((a,b)=>b[1]-a[1]).slice(0,5).map(([id,cnt])=>{let p=poems.find(x=>x.id==id);return p?`<div class="flex justify-between text-sm py-1 border-b border-white/5"><span class="text-gray-300">${p.t}</span><span class="text-gray-500">${cnt}次</span></div>`:''}).join('')}
+    </div>
+    <div class="glass p-4"><h4 class="text-sm font-bold text-yellow-400 mb-3">最近操作</h4>
+      ${adminLogs.slice(0,5).map(l=>`<div class="text-sm py-1 border-b border-white/5"><span class="text-gray-500">${l.time}</span> <span class="text-gray-300">${l.action}</span></div>`).join('')}
+      ${adminLogs.length===0?'<p class="text-gray-500 text-sm">暂无记录</p>':''}
+    </div>
+  </div>`;
+}
+
+// 编辑统计
+function editStat(key,current){
+  let val=prompt(`修改"${key}"的值：`,current);
+  if(val!==null&&!isNaN(parseInt(val))){
+    modifiedStats[key]=parseInt(val);
+    localStorage.setItem('gushi_modified_stats',JSON.stringify(modifiedStats));
+    addLog(`修改统计 ${key}: ${current} → ${val}`);
+    renderAdmin();
+  }
+}
+
+// 统计图表
+function renderCharts(el){
+  let s=getStats();
+  el.innerHTML=`
+  <h3 class="text-lg font-bold t-gold mb-4">📈 统计图表</h3>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div class="glass p-4"><h4 class="text-sm text-yellow-400 mb-3">诗文类型分布</h4><canvas id="chartType"></canvas></div>
+    <div class="glass p-4"><h4 class="text-sm text-yellow-400 mb-3">年级分布</h4><canvas id="chartGrade"></canvas></div>
+    <div class="glass p-4"><h4 class="text-sm text-yellow-400 mb-3">访问趋势（近7天）</h4><canvas id="chartVisit"></canvas></div>
+    <div class="glass p-4"><h4 class="text-sm text-yellow-400 mb-3">热门诗文TOP5</h4><canvas id="chartHot"></canvas></div>
+  </div>`;
+  setTimeout(()=>{
+    let types={},grades={};
+    poems.forEach(p=>{types[p.tp]=(types[p.tp]||0)+1;grades[p.g]=(grades[p.g]||0)+1});
+    new Chart(document.getElementById('chartType'),{type:'pie',data:{labels:Object.keys(types),datasets:[{data:Object.values(types),backgroundColor:['#f0b90b','#00d4ff','#a855f7','#f97316','#ef4444']}]},options:{plugins:{legend:{labels:{color:'#ccc'}}}}});
+    new Chart(document.getElementById('chartGrade'),{type:'doughnut',data:{labels:Object.keys(grades),datasets:[{data:Object.values(grades),backgroundColor:['#22c55e','#3b82f6','#ef4444']}]},options:{plugins:{legend:{labels:{color:'#ccc'}}}}});
+    let last7=[];for(let i=6;i>=0;i--){let d=new Date();d.setDate(d.getDate()-i);let ds=d.toISOString().slice(0,10);let v=visitLog.find(x=>x.date===ds);last7.push({label:ds.slice(5),value:v?v.count:0})}
+    new Chart(document.getElementById('chartVisit'),{type:'line',data:{labels:last7.map(x=>x.label),datasets:[{label:'访问量',data:last7.map(x=>x.value),borderColor:'#00d4ff',backgroundColor:'rgba(0,212,255,.1)',fill:true,tension:.4}]},options:{plugins:{legend:{labels:{color:'#ccc'}}},scales:{x:{ticks:{color:'#999'}},y:{ticks:{color:'#999'}}}}});
+    let hotP=Object.entries(viewCounts).sort((a,b)=>b[1]-a[1]).slice(0,5);
+    let hotNames=hotP.map(([id])=>{let p=poems.find(x=>x.id==id);return p?p.t:'未知'});
+    new Chart(document.getElementById('chartHot'),{type:'bar',data:{labels:hotNames,datasets:[{label:'阅读量',data:hotP.map(x=>x[1]),backgroundColor:['#f0b90b','#00d4ff','#a855f7','#22c55e','#ef4444']}]},options:{plugins:{legend:{labels:{color:'#ccc'}}},scales:{x:{ticks:{color:'#999'}},y:{ticks:{color:'#999'}}}}});
+  },100);
+}
+
+// 诗文管理
+function renderPoemManage(el){
+  el.innerHTML=`
+  <h3 class="text-lg font-bold t-gold mb-4">📖 诗文管理</h3>
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm">
+      <thead><tr class="text-left text-gray-400 border-b border-white/10">
+        <th class="py-2 px-3">标题</th><th class="py-2 px-3">作者</th><th class="py-2 px-3">朝代</th><th class="py-2 px-3">年级</th><th class="py-2 px-3">类型</th><th class="py-2 px-3">阅读量(可点击修改)</th><th class="py-2 px-3">操作</th>
+      </tr></thead>
+      <tbody>
+        ${poems.map(p=>`<tr class="border-b border-white/5 hover:bg-white/03">
+          <td class="py-2 px-3 text-yellow-400">${p.t}</td>
+          <td class="py-2 px-3">${p.a}</td>
+          <td class="py-2 px-3">${p.d}</td>
+          <td class="py-2 px-3">${p.g}</td>
+          <td class="py-2 px-3">${p.tp}</td>
+          <td class="py-2 px-3"><span onclick="editViewCount(${p.id},${viewCounts[p.id]||0})" class="cursor-pointer text-yellow-400 hover:underline" title="点击修改阅读量">${viewCounts[p.id]||0}</span></td>
+          <td class="py-2 px-3"><button onclick="editPoem(${p.id})" class="text-cyan-400 hover:underline text-xs mr-2">编辑</button><button onclick="delPoem(${p.id})" class="text-red-400 hover:underline text-xs">删除</button></td>
+        </tr>`).join('')}
+      </tbody>
+    </table>
+  </div>`;
+}
+
+// 编辑阅读量
+function editViewCount(id,current){
+  let val=prompt(`修改「${poems.find(x=>x.id===id)?.t}」的阅读量：`,current);
+  if(val!==null&&!isNaN(parseInt(val))){
+    viewCounts[id]=parseInt(val);
+    saveViews();
+    addLog(`修改阅读量 ID:${id}: ${current} → ${val}`);
+    renderAdmin();
+  }
+}
+
+// 编辑诗文
+function editPoem(id){
+  let p=poems.find(x=>x.id===id);if(!p)return;
+  openModal(`
+  <div class="p-6">
+    <h3 class="text-lg font-bold t-gold mb-4">编辑诗文</h3>
+    <div class="grid gap-3">
+      <div class="grid grid-cols-2 gap-3">
+        <div><label class="text-xs text-gray-400">标题</label><input id="ep_t" value="${p.t}"></div>
+        <div><label class="text-xs text-gray-400">作者</label><input id="ep_a" value="${p.a}"></div>
+      </div>
+      <div class="grid grid-cols-3 gap-3">
+        <div><label class="text-xs text-gray-400">朝代</label><input id="ep_d" value="${p.d}"></div>
+        <div><label class="text-xs text-gray-400">年级</label><select id="ep_g"><option ${p.g==='小学'?'selected':''}>小学</option><option ${p.g==='初中'?'selected':''}>初中</option><option ${p.g==='高中'?'selected':''}>高中</option></select></div>
+        <div><label class="text-xs text-gray-400">类型</label><select id="ep_tp"><option ${p.tp==='诗'?'selected':''}>诗</option><option ${p.tp==='词'?'selected':''}>词</option><option ${p.tp==='曲'?'selected':''}>曲</option><option ${p.tp==='文'?'selected':''}>文</option></select></div>
+      </div>
+      <div><label class="text-xs text-gray-400">原文</label><textarea id="ep_c" rows="4">${p.c}</textarea></div>
+      <div><label class="text-xs text-gray-400">译文</label><textarea id="ep_tr" rows="3">${p.tr}</textarea></div>
+      <div><label class="text-xs text-gray-400">注释</label><textarea id="ep_n" rows="2">${p.n||''}</textarea></div>
+      <div><label class="text-xs text-gray-400">赏析</label><textarea id="ep_ap" rows="2">${p.ap||''}</textarea></div>
+    </div>
+    <div class="mt-4 flex justify-end gap-2">
+      <button onclick="closeModal()" class="px-4 py-2 rounded-lg text-sm border border-white/20 hover:bg-white/05">取消</button>
+      <button onclick="saveEditPoem(${id})" class="btn-g px-4 py-2 text-sm">保存</button>
+    </div>
+  </div>`);
+}
+function saveEditPoem(id){
+  let p=poems.find(x=>x.id===id);if(!p)return;
+  p.t=document.getElementById('ep_t').value;
+  p.a=document.getElementById('ep_a').value;
+  p.d=document.getElementById('ep_d').value;
+  p.g=document.getElementById('ep_g').value;
+  p.tp=document.getElementById('ep_tp').value;
+  p.c=document.getElementById('ep_c').value;
+  p.tr=document.getElementById('ep_tr').value;
+  p.n=document.getElementById('ep_n').value;
+  p.ap=document.getElementById('ep_ap').value;
+  let ci=customPoems.findIndex(x=>x.id===id);
+  if(ci>=0)customPoems[ci]=p; else customPoems.push(p);
+  saveCustom();
+  addLog(`编辑诗文: ${p.t}`);closeModal();renderAdmin();
+}
+function delPoem(id){
+  if(!confirm('确定删除此诗文？'))return;
+  poems=poems.filter(p=>p.id!==id);
+  customPoems=customPoems.filter(p=>p.id!==id);
+  saveCustom();addLog(`删除诗文 ID:${id}`);renderAdmin();
+}
+
+// 添加诗文
+function renderAddPoem(el){
+  el.innerHTML=`
+  <h3 class="text-lg font-bold t-gold mb-4">➕ 添加诗文</h3>
+  <div class="glass p-6 max-w-2xl">
+    <div class="grid gap-3">
+      <div class="grid grid-cols-2 gap-3">
+        <div><label class="text-xs text-gray-400">标题 *</label><input id="np_t" placeholder="诗文名"></div>
+        <div><label class="text-xs text-gray-400">作者 *</label><input id="np_a" placeholder="作者名"></div>
+      </div>
+      <div class="grid grid-cols-3 gap-3">
+        <div><label class="text-xs text-gray-400">朝代</label><input id="np_d" placeholder="如：唐"></div>
+        <div><label class="text-xs text-gray-400">年级</label><select id="np_g"><option>小学</option><option>初中</option><option selected>高中</option></select></div>
+        <div><label class="text-xs text-gray-400">类型</label><select id="np_tp"><option>诗</option><option>词</option><option>曲</option><option>文</option></select></div>
+      </div>
+      <div><label class="text-xs text-gray-400">原文 *</label><textarea id="np_c" rows="5" placeholder="请输入原文内容"></textarea></div>
+      <div><label class="text-xs text-gray-400">译文</label><textarea id="np_tr" rows="3" placeholder="请输入白话文翻译"></textarea></div>
+      <div><label class="text-xs text-gray-400">注释</label><textarea id="np_n" rows="2" placeholder="重点词语注释"></textarea></div>
+      <div><label class="text-xs text-gray-400">赏析</label><textarea id="np_ap" rows="2" placeholder="诗文赏析"></textarea></div>
+    </div>
+    <button onclick="addNewPoem()" class="btn-g mt-4 px-6 py-2 text-sm">添加诗文</button>
+  </div>`;
+}
+function addNewPoem(){
+  let t=document.getElementById('np_t').value.trim();
+  let a=document.getElementById('np_a').value.trim();
+  let c=document.getElementById('np_c').value.trim();
+  if(!t||!a||!c){alert('请填写标题、作者和原文');return}
+  let maxId=poems.reduce((m,p)=>Math.max(m,p.id),0);
+  let np={id:maxId+1,t,a,d:document.getElementById('np_d').value||'未知',g:document.getElementById('np_g').value,tp:document.getElementById('np_tp').value,c,tr:document.getElementById('np_tr').value,n:document.getElementById('np_n').value,ap:document.getElementById('np_ap').value};
+  poems.push(np);customPoems.push(np);saveCustom();
+  addLog(`添加诗文: ${t}`);alert('添加成功！');
+  document.getElementById('np_t').value='';document.getElementById('np_a').value='';document.getElementById('np_c').value='';
+  document.getElementById('np_tr').value='';document.getElementById('np_n').value='';document.getElementById('np_ap').value='';
+}
+
+// 访客记录
+function renderVisitors(el){
+  el.innerHTML=`
+  <h3 class="text-lg font-bold t-gold mb-4">👥 访客记录</h3>
+  <div class="glass p-4 mb-4">
+    <div class="flex justify-between items-center mb-3">
+      <span class="text-sm text-gray-400">近30天访问统计</span>
+      <span class="text-sm text-yellow-400">总访问: ${siteVisits}</span>
+    </div>
+    <div class="overflow-x-auto"><table class="w-full text-sm">
+      <thead><tr class="text-gray-400 border-b border-white/10"><th class="py-2 px-3 text-left">日期</th><th class="py-2 px-3 text-right">访问量</th></tr></thead>
+      <tbody>${visitLog.slice().reverse().slice(0,30).map(v=>`<tr class="border-b border-white/5"><td class="py-1.5 px-3 text-gray-300">${v.date}</td><td class="py-1.5 px-3 text-right text-yellow-400">${v.count}</td></tr>`).join('')}
+      ${visitLog.length===0?'<tr><td colspan="2" class="py-4 text-center text-gray-500">暂无记录</td></tr>':''}
+      </tbody>
+    </table></div>
+  </div>`;
+}
+
+// IP封禁
+function renderBanned(el){
+  el.innerHTML=`
+  <h3 class="text-lg font-bold t-gold mb-4">🚫 IP封禁管理</h3>
+  <div class="glass p-4 mb-4">
+    <div class="flex gap-2 mb-4">
+      <input id="banIp" placeholder="输入要封禁的IP地址" class="flex-1 px-3 py-2 rounded-lg text-sm">
+      <button onclick="banIP()" class="btn-g px-4 py-2 text-sm">封禁</button>
+    </div>
+    ${bannedIPs.length===0?'<p class="text-gray-500 text-sm text-center py-4">暂无封禁IP</p>':`
+    <div class="space-y-2">${bannedIPs.map((ip,i)=>`<div class="flex justify-between items-center text-sm py-2 px-3 rounded bg-white/03">
+      <span class="text-gray-300">${ip}</span>
+      <button onclick="unbanIP(${i})" class="text-red-400 hover:underline text-xs">解封</button>
+    </div>`).join('')}</div>`}
+  </div>`;
+}
+function banIP(){
+  let ip=document.getElementById('banIp').value.trim();
+  if(!ip){alert('请输入IP地址');return}
+  if(bannedIPs.includes(ip)){alert('该IP已被封禁');return}
+  bannedIPs.push(ip);localStorage.setItem('gushi_banned_ip',JSON.stringify(bannedIPs));
+  addLog(`封禁IP: ${ip}`);renderAdmin();
+}
+function unbanIP(i){
+  let ip=bannedIPs[i];bannedIPs.splice(i,1);
+  localStorage.setItem('gushi_banned_ip',JSON.stringify(bannedIPs));
+  addLog(`解封IP: ${ip}`);renderAdmin();
+}
+
+// 辅助：生成checkbox选项HTML
+function ckItem(key, label, extraClass, isRed){
+  var checked = GS[key] ? 'checked' : '';
+  var redCls = isRed ? ' text-red-400' : '';
+  return '<label class="flex items-center gap-2.5 text-sm cursor-pointer select-none hover:text-white/90 transition'+redCls+'"><input type="checkbox" id="gs_'+key+'" '+checked+' class="w-4 h-4 rounded accent-yellow-500 cursor-pointer" onchange="GS.'+key+'=this.checked;localStorage.setItem(\'gushi_'+key+'\',this.checked?\'1\':\'0\')"> <span>'+label+'</span></label>';
+}
+
+// 全局设置
+function renderSettings(el){
+  el.innerHTML=`
+  <h3 class="text-lg font-bold t-gold mb-4">⚙️ 全局设置</h3>
+  <div class="space-y-5 max-w-3xl">
+    <!-- 管理员 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">🔐</span> 管理员设置</h4>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div><label class="text-xs text-gray-400 block mb-1.5">管理员密码</label><input id="gs_adminPwd" type="text" value="${GS.adminPwd}" class="w-full px-3 py-2 rounded-lg text-sm"><p class="text-xs text-red-400/70 mt-1">⚠️ 密码将写入代码，发布后可见！</p></div>
+        <div><label class="text-xs text-gray-400 block mb-1.5">后台入口透明度（0~1，越小越隐蔽）</label><input id="gs_adminEntryVisible" type="number" step="0.1" min="0" max="1" value="${GS.adminEntryVisible}" class="w-full px-3 py-2 rounded-lg text-sm"></div>
+      </div>
+    </div>
+
+    <!-- 导航栏开关 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">🧭</span> 导航栏显示控制</h4>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-x-6 gap-y-3">
+        ${ckItem('navShowHome','首页','home')}
+        ${ckItem('navShowList','全部诗文','list')}
+        ${ckItem('navShowFav','我的收藏','fav')}
+        ${ckItem('navShowDaily','每日推荐','daily')}
+        ${ckItem('navShowCommunity','社区','chat')}
+      </div>
+    </div>
+
+    <!-- 首页设置 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">🏠</span> 首页模块</h4>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-3">
+        ${ckItem('homeShowSearch','显示搜索框','search')}
+        ${ckItem('homeShowDaily','显示每日推荐','daily')}
+        ${ckItem('homeShowPoets','显示精选诗人','poets')}
+      </div>
+    </div>
+
+    <!-- 诗文详情 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">📖</span> 诗文详情页</h4>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-3">
+        ${ckItem('poemShowViews','显示阅读量','views')}
+        ${ckItem('poemShowFavBtn','显示收藏按钮','fav')}
+        ${ckItem('poemShowTags','显示标签','tags')}
+      </div>
+    </div>
+
+    <!-- 每日推荐 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">🌅</span> 每日推荐</h4>
+      <div>${ckItem('dailyAutoView','打开时自动计入阅读量','autoview')}</div>
+    </div>
+
+    <!-- 社区功能 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">💬</span> 社区功能</h4>
+      <div class="space-y-3">
+        ${ckItem('communityEnabled','开启社区功能','comon')}
+        ${ckItem('communityNeedLogin','社区需要登录后才能使用','comlog')}
+      </div>
+    </div>
+
+    <!-- 注册登录 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">📝</span> 注册与登录</h4>
+      <div class="space-y-3">
+        ${ckItem('registerEnabled','允许新用户注册','reg')}
+        <div><label class="text-xs text-gray-400 block mb-1.5">密码最短位数</label><input id="gs_registerMinPwd" type="number" min="4" max="20" value="${GS.registerMinPwd}" class="w-full max-w-[200px] px-3 py-2 rounded-lg text-sm"></div>
+      </div>
+    </div>
+
+    <!-- 页脚设置 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">📄</span> 页脚信息</h4>
+      <div class="grid gap-3">
+        <div><label class="text-xs text-gray-400 block mb-1.5">版权信息</label><input id="gs_footerCopyright" value="${GS.footerCopyright}" class="w-full px-3 py-2 rounded-lg text-sm"></div>
+        <div><label class="text-xs text-gray-400 block mb-1.5">免责声明</label><input id="gs_footerDisclaimer" value="${GS.footerDisclaimer}" class="w-full px-3 py-2 rounded-lg text-sm"></div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div><label class="text-xs text-gray-400 block mb-1.5">托管声明</label><input id="gs_footerHosting" value="${GS.footerHosting}" class="w-full px-3 py-2 rounded-lg text-sm"></div>
+          <div><label class="text-xs text-gray-400 block mb-1.5">开发者邮箱</label><input id="gs_footerEmail" value="${GS.footerEmail}" class="w-full px-3 py-2 rounded-lg text-sm"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 公告设置 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">📢</span> 公告设置</h4>
+      <div class="space-y-3">
+        <div><label class="text-xs text-gray-400 block mb-1.5">公告内容（留空则不显示）</label><textarea id="gs_announcement" class="w-full h-24" placeholder="输入公告内容...">${GS.announcement||''}</textarea></div>
+        ${ckItem('announcementAutoShow','打开网站时自动弹出公告','annauto')}
+      </div>
+    </div>
+
+    <!-- 主题颜色 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">🎨</span> 主题颜色</h4>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div><label class="text-xs text-gray-400 block mb-1.5">背景色（深）</label><input id="gs_themeBg1" type="color" value="${GS.themeBg1}" class="w-full h-11 rounded-lg cursor-pointer border border-white/10"></div>
+        <div><label class="text-xs text-gray-400 block mb-1.5">背景色（浅）</label><input id="gs_themeBg2" type="color" value="${GS.themeBg2}" class="w-full h-11 rounded-lg cursor-pointer border border-white/10"></div>
+        <div><label class="text-xs text-gray-400 block mb-1.5">强调金色</label><input id="gs_themeGold" type="color" value="${GS.themeGold}" class="w-full h-11 rounded-lg cursor-pointer border border-white/10"></div>
+        <div><label class="text-xs text-gray-400 block mb-1.5">辅助青色</label><input id="gs_themeCyan" type="color" value="${GS.themeCyan}" class="w-full h-11 rounded-lg cursor-pointer border border-white/10"></div>
+      </div>
+    </div>
+
+    <!-- 安全与访问 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">🛡️</span> 安全与访问控制</h4>
+      <div class="space-y-3">
+        ${ckItem('enableVisitorLog','记录访客日志','vlog')}
+        ${ckItem('enableBannedIP','启用IP封禁功能','bip')}
+        ${ckItem('enableBannedUser','启用用户封禁功能','busr')}
+      </div>
+    </div>
+
+    <!-- 网站维护 -->
+    <div class="glass p-5 rounded-xl border-red-900/30">
+      <h4 class="text-sm font-bold text-red-400 mb-4 flex items-center gap-2"><span class="text-base">🚧</span> 网站维护模式</h4>
+      <div class="space-y-3">
+        ${ckItem('siteClosed','<span class="text-red-400 font-medium">关闭网站（关闭后所有人只能看到维护提示）</span>','closed',true)}
+        <div><label class="text-xs text-gray-400 block mb-1.5">关闭提示语</label><input id="gs_siteCloseMsg" value="${GS.siteCloseMsg}" class="w-full px-3 py-2 rounded-lg text-sm bg-black/20 border border-red-900/30"></div>
+      </div>
+    </div>
+
+    <!-- 数据管理 -->
+    <div class="glass p-5 rounded-xl">
+      <h4 class="text-sm font-bold text-yellow-400 mb-4 flex items-center gap-2"><span class="text-base">🗑️</span> 数据管理（仅影响本地浏览器）</h4>
+      <div class="space-y-3">
+        <div class="flex justify-between items-center p-3 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] transition">
+          <div><p class="text-sm font-medium">恢复真实统计数据</p><p class="text-xs text-gray-500">清除手动修改过的统计数值，还原为真实数据</p></div>
+          <button onclick="if(confirm('确定恢复真实数据？')){resetRealStats();renderAdmin()}" class="px-4 py-2 rounded-lg text-sm bg-green-600/80 hover:bg-green-500 text-white transition shrink-0">恢复</button>
+        </div>
+        <div class="flex justify-between items-center p-3 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] transition">
+          <div><p class="text-sm font-medium">清除阅读记录</p><p class="text-xs text-gray-500">清除所有诗文的累计阅读次数</p></div>
+          <button onclick="if(confirm('确定清除？')){viewCounts={};saveViews();addLog('清除阅读记录');renderAdmin()}" class="px-4 py-2 rounded-lg text-sm bg-red-600/80 hover:bg-red-500 text-white transition shrink-0">清除</button>
+        </div>
+        <div class="flex justify-between items-center p-3 rounded-lg bg-white/[0.03] hover:bg-white/[0.06] transition">
+          <div><p class="text-sm font-medium">清除收藏记录</p><p class="text-xs text-gray-500">清除所有用户的收藏数据</p></div>
+          <button onclick="if(confirm('确定清除？')){favIds=[];saveFav();addLog('清除收藏记录');renderAdmin()}" class="px-4 py-2 rounded-lg text-sm bg-red-600/80 hover:bg-red-500 text-white transition shrink-0">清除</button>
+        </div>
+        <div class="flex justify-between items-center p-3 rounded-lg bg-red-950/30 hover:bg-red-950/50 transition">
+          <div><p class="text-sm font-medium text-red-300">⚠️ 重置所有数据</p><p class="text-xs text-gray-500">清除所有localStorage数据，网站恢复初始状态</p></div>
+          <button onclick="if(confirm('⚠️ 此操作将清除所有数据且不可恢复！确定继续？')){Object.keys(localStorage).filter(k=>k.startsWith('gushi_')).forEach(k=>localStorage.removeItem(k));location.reload()}" class="px-4 py-2 rounded-lg text-sm bg-red-700 hover:bg-red-600 text-white transition shrink-0">重置全部</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="mt-8 flex gap-4 max-w-3xl">
+    <button onclick="saveAndPublishGS()" class="btn-g px-8 py-3.5 text-sm font-medium flex-1 text-base shadow-lg shadow-yellow-500/20">🚀 一键发布网站（下载新HTML）</button>
+    <button onclick="saveGSLocal()" class="px-6 py-3.5 text-sm border border-yellow-500/40 text-yellow-400 rounded-lg hover:bg-yellow-500/10 transition font-medium">👁️ 仅本地预览</button>
+  </div>
+  <div class="mt-3 p-3 glass rounded-lg text-xs text-gray-400 leading-relaxed max-w-3xl">
+    💡 <strong class="text-yellow-400/80">「本地预览」</strong>：只在你的浏览器中立即生效，方便调试。<br/>
+    💡 <strong class="text-yellow-400/80">「一键发布」</strong>：生成包含最新设置的完整HTML文件，下载后上传替换GitHub上的旧文件，部署完成后<strong class="text-green-400">所有人都能看到你的修改</strong>。
+  </div>`;
+}
+
+// 操作日志
+function renderLogs(el){
+  el.innerHTML=`
+  <h3 class="text-lg font-bold t-gold mb-4">📋 操作日志</h3>
+  <div class="glass p-4">
+    ${adminLogs.length===0?'<p class="text-gray-500 text-sm text-center py-4">暂无日志</p>':`
+    <div class="space-y-1 max-h-96 overflow-y-auto">${adminLogs.map(l=>`<div class="text-sm py-1.5 px-3 border-b border-white/5 flex justify-between"><span class="text-gray-300">${l.action}</span><span class="text-gray-500 text-xs">${l.time}</span></div>`).join('')}</div>`}
+  </div>`;
+}
+
+// 公告设置（已移至全局设置中，此页面作为快捷入口）
+function renderAnnouncement(el){
+  let ann=GS.announcement;
+  el.innerHTML=`
+  <h3 class="text-lg font-bold t-gold mb-4">📢 公告设置</h3>
+  <div class="glass p-4 mb-4 border-l-4 border-yellow-500">
+    <p class="text-sm text-yellow-400 font-bold mb-1">⚠️ 提示</p>
+    <p class="text-xs text-gray-400">公告已纳入全局设置系统，修改后请到「<span class="text-yellow-400 cursor-pointer" onclick="adminTab='settings';renderAdmin()">全局设置</span>」中点击「一键发布网站」才能让所有人看到。</p>
+  </div>
+  <div class="glass p-4 mb-4">
+    <p class="text-sm text-gray-400 mb-3">设置公告后，用户每次打开网站会自动弹出公告窗口。留空则不显示公告。</p>
+    <textarea id="annText" class="w-full h-32 mb-3" placeholder="请输入公告内容...">${ann}</textarea>
+    <div class="flex gap-2">
+      <button onclick="saveAnnouncementGS()" class="btn-g px-4 py-2 text-sm">保存公告</button>
+      <button onclick="clearAnnouncementGS()" class="px-4 py-2 text-sm border border-white/20 rounded-lg hover:bg-white/5">清除公告</button>
+    </div>
+    <p id="annMsg" class="text-sm mt-2 hidden"></p>
+  </div>
+  <div class="glass p-4">
+    <h4 class="text-sm font-bold text-yellow-400 mb-2">预览效果</h4>
+    <div class="bg-black/20 rounded-lg p-4 text-center">
+      <div class="text-2xl mb-2">📢</div>
+      <h3 class="text-lg font-bold t-gold mb-2">网站公告</h3>
+      <p class="text-gray-300 text-sm whitespace-pre-line">${ann||'（暂无公告）'}</p>
+    </div>
+  </div>`;
+}
+function saveAnnouncementGS(){
+  let annEl=document.getElementById('annText');
+  let text=annEl?annEl.value.trim():(document.getElementById('gs_announcement')?.value?.trim()||'');
+  GS.announcement=text;
+  localStorage.setItem('gushi_announcement',text);
+  addLog('更新网站公告（需发布生效）');
+  renderAdmin();
+  setTimeout(()=>{
+    let msg=document.getElementById('annMsg');
+    if(msg){msg.textContent='✅ 公告已保存到本地，请到「全局设置」点击「一键发布网站」让所有人看到';msg.className='text-green-400 text-sm mt-2';}
+  },50);
+}
+function clearAnnouncementGS(){
+  GS.announcement='';
+  localStorage.removeItem('gushi_announcement');
+  addLog('清除网站公告（需发布生效）');
+  renderAdmin();
+  setTimeout(()=>{
+    let msg=document.getElementById('annMsg');
+    if(msg){msg.textContent='✅ 公告已清除，请到「全局设置」点击「一键发布网站」让所有人看到';msg.className='text-green-400 text-sm mt-2';}
+  },50);
+}
+
+// 收集GS设置
+function collectGS(){
+  let g=chk=>{let el=document.getElementById('gs_'+chk);return el?el.checked:GS[chk];};
+  let v=id=>{let el=document.getElementById('gs_'+id);return el?el.value:GS[id];};
+  return{
+    siteName:v('siteName')||GS.siteName,
+    siteSlogan:v('siteSlogan')||GS.siteSlogan,
+    siteVersion:v('siteVersion')||GS.siteVersion,
+    adminPwd:v('adminPwd')||GS.adminPwd,
+    footerCopyright:v('footerCopyright')||GS.footerCopyright,
+    footerDisclaimer:v('footerDisclaimer')||GS.footerDisclaimer,
+    footerHosting:v('footerHosting')||GS.footerHosting,
+    footerEmail:v('footerEmail')||GS.footerEmail,
+    navShowHome:g('navShowHome'),
+    navShowList:g('navShowList'),
+    navShowFav:g('navShowFav'),
+    navShowDaily:g('navShowDaily'),
+    navShowCommunity:g('navShowCommunity'),
+    announcement:v('announcement')||GS.announcement||'',
+    announcementAutoShow:g('announcementAutoShow')!==undefined?g('announcementAutoShow'):GS.announcementAutoShow,
+    homeShowSearch:g('homeShowSearch'),
+    homeShowDaily:g('homeShowDaily'),
+    homeShowPoets:g('homeShowPoets'),
+    defaultGrade:v('defaultGrade')||GS.defaultGrade,
+    defaultType:v('defaultType')||GS.defaultType,
+    poemShowViews:g('poemShowViews'),
+    poemShowFavBtn:g('poemShowFavBtn'),
+    poemShowTags:g('poemShowTags'),
+    dailyAutoView:g('dailyAutoView'),
+    communityEnabled:g('communityEnabled'),
+    communityNeedLogin:g('communityNeedLogin'),
+    registerEnabled:g('registerEnabled'),
+    registerMinPwd:parseInt(v('registerMinPwd'))||6,
+    adminEntryVisible:parseFloat(v('adminEntryVisible'))??0.3,
+    themeBg1:v('themeBg1')||GS.themeBg1,
+    themeBg2:v('themeBg2')||GS.themeBg2,
+    themeGold:v('themeGold')||GS.themeGold,
+    themeCyan:v('themeCyan')||GS.themeCyan,
+    enableVisitorLog:g('enableVisitorLog'),
+    enableBannedIP:g('enableBannedIP'),
+    enableBannedUser:g('enableBannedUser'),
+    siteClosed:g('siteClosed'),
+    siteCloseMsg:v('siteCloseMsg')||GS.siteCloseMsg,
+    welcomeMsg:v('welcomeMsg')??GS.welcomeMsg
+  };
+}
+
+// 本地预览（不生成文件）
+function saveGSLocal(){
+  let newGS=collectGS();
+  Object.assign(GS,newGS);
+  // 应用主题色
+  document.documentElement.style.setProperty('--bg1',GS.themeBg1);
+  document.documentElement.style.setProperty('--bg2',GS.themeBg2);
+  document.documentElement.style.setProperty('--gold',GS.themeGold);
+  document.documentElement.style.setProperty('--cyan',GS.themeCyan);
+  // 重新渲染导航栏和页脚
+  renderStaticElements();
+  addLog('本地预览设置已应用');
+  openModal(`<div class="p-6 text-center" style="text-align:center;max-width:400px;margin:0 auto;"><div class="text-3xl mb-3">✅</div><h3 class="text-lg font-bold t-gold mb-2">本地预览已生效</h3><p class="text-gray-400 text-sm mb-3">设置只在你的浏览器中生效，其他人看不到。</p><p class="text-yellow-400 text-sm">如需让所有人看到，请点击「一键发布网站」下载新HTML并上传替换。</p><button onclick="closeModal();showPage('home')" class="btn-g mt-4 px-6 py-2 text-sm">查看效果</button></div>`);
+}
+
+// 一键发布网站（生成新HTML下载）
+function saveAndPublishGS(){
+  let newGS=collectGS();
+  Object.assign(GS,newGS);
+  addLog('发布网站（生成新HTML）');
+  // 获取当前页面完整HTML
+  let html=document.documentElement.outerHTML;
+  // 确保有doctype
+  if(!html.startsWith('<!DOCTYPE'))html='<!DOCTYPE html>\n'+html;
+  // 替换GS对象为新的值
+  let gsStr='const GS='+JSON.stringify(newGS,null,2)+';';
+  html=html.replace(/const GS=\{[\s\S]*?\};/,gsStr);
+  // 创建下载
+  let blob=new Blob([html],{type:'text/html;charset=utf-8'});
+  let url=URL.createObjectURL(blob);
+  let a=document.createElement('a');
+  a.href=url;
+  a.download='index.html';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+  openModal(`<div class="p-6 text-center" style="text-align:center;max-width:450px;margin:0 auto;"><div class="text-4xl mb-3">🚀</div><h3 class="text-xl font-bold t-gold mb-3">发布成功！</h3><div class="text-left text-sm space-y-2 mb-4"><p class="text-gray-300">✅ 新的 <code class="text-yellow-400">index.html</code> 已开始下载</p><p class="text-gray-300">👉 接下来你需要：</p><ol class="text-gray-400 space-y-1 ml-4 list-decimal"><li>将下载的文件放到桌面替换旧的</li><li>上传到 GitHub 替换仓库中的 index.html</li><li>等待 GitHub Pages 自动部署（约1-2分钟）</li></ol><p class="text-yellow-400 mt-2">替换后所有人访问网站都能看到你的设置！</p></div><button onclick="closeModal()" class="btn-g px-6 py-2 text-sm">知道了</button></div>`);
+}
+
+// 反馈管理
+function renderFeedbacks(el){
+  let feedbacks=JSON.parse(localStorage.getItem('gushi_feedbacks')||'[]');
+  el.innerHTML=`
+  <h3 class="text-lg font-bold t-gold mb-4">💬 用户反馈 (${feedbacks.length}条)</h3>
+  <div class="glass p-4">
+    ${feedbacks.length===0?'<p class="text-gray-500 text-sm text-center py-4">暂无用户反馈</p>':`
+    <div class="space-y-3 max-h-[500px] overflow-y-auto">${feedbacks.map((f,i)=>`<div class="bg-black/20 rounded-lg p-3">
+      <div class="flex justify-between items-center mb-2">
+        <span class="text-yellow-400 font-bold">${f.user}</span>
+        <span class="text-gray-500 text-xs">${f.time}</span>
+      </div>
+      <p class="text-gray-300 text-sm mb-2">${f.content}</p>
+      <p class="text-gray-500 text-xs">邮箱：${f.email}</p>
+      <button onclick="deleteFeedback(${i})" class="mt-2 text-xs text-red-400 hover:underline">删除</button>
+    </div>`).join('')}</div>`}
+  </div>
+  ${feedbacks.length>0?`<button onclick="clearAllFeedbacks()" class="mt-4 px-4 py-2 text-sm border border-red-400/50 text-red-400 rounded-lg hover:bg-red-400/10">清空所有反馈</button>`:''}`;
+}
+function deleteFeedback(idx){
+  let feedbacks=JSON.parse(localStorage.getItem('gushi_feedbacks')||'[]');
+  feedbacks.splice(idx,1);
+  localStorage.setItem('gushi_feedbacks',JSON.stringify(feedbacks));
+  addLog('删除一条用户反馈');
+  renderAdmin();
+}
+function clearAllFeedbacks(){
+  if(confirm('确定清空所有反馈？')){
+    localStorage.removeItem('gushi_feedbacks');
+    addLog('清空所有用户反馈');
+    renderAdmin();
+  }
+}
+
+// 用户管理
+function renderUsers(el){
+  el.innerHTML=`
+  <h3 class="text-lg font-bold t-gold mb-4">👤 用户管理 (${users.length}人)</h3>
+  <div class="glass p-4">
+    ${users.length===0?'<p class="text-gray-500 text-sm text-center py-4">暂无注册用户</p>':`
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead><tr class="border-b border-white/10"><th class="text-left py-2 px-3">昵称</th><th class="text-left py-2 px-3">邮箱</th><th class="text-left py-2 px-3">注册时间</th><th class="text-center py-2 px-3">状态</th><th class="text-center py-2 px-3">操作</th></tr></thead>
+        <tbody>${users.map((u,i)=>`<tr class="border-b border-white/5 hover:bg-white/5">
+          <td class="py-2 px-3"><span class="font-bold text-yellow-400">${u.name}</span></td>
+          <td class="py-2 px-3 text-gray-400">${u.email}</td>
+          <td class="py-2 px-3 text-gray-500 text-xs">${u.regTime}</td>
+          <td class="py-2 px-3 text-center">${bannedUsers.includes(u.email)?'<span class="text-red-400">已封禁</span>':'<span class="text-green-400">正常</span>'}</td>
+          <td class="py-2 px-3 text-center">
+            ${bannedUsers.includes(u.email)?`<button onclick="unbanUser('${u.email}')" class="text-xs text-green-400 hover:underline">解封</button>`:`<button onclick="banUser('${u.email}')" class="text-xs text-red-400 hover:underline">封禁</button>`}
+            <button onclick="deleteUser(${i})" class="text-xs text-gray-400 hover:underline ml-2">删除</button>
+          </td>
+        </tr>`).join('')}</tbody>
+      </table>
+    </div>`}
+  </div>`;
+}
+function banUser(email){
+  if(!bannedUsers.includes(email)){
+    bannedUsers.push(email);
+    localStorage.setItem('gushi_banned_users',JSON.stringify(bannedUsers));
+    addLog('封禁用户: '+email);
+    renderAdmin();
+  }
+}
+function unbanUser(email){
+  let idx=bannedUsers.indexOf(email);
+  if(idx>=0){
+    bannedUsers.splice(idx,1);
+    localStorage.setItem('gushi_banned_users',JSON.stringify(bannedUsers));
+    addLog('解封用户: '+email);
+    renderAdmin();
+  }
+}
+function deleteUser(idx){
+  let u=users[idx];
+  if(confirm('确定删除用户 '+u.name+'？此操作不可恢复。')){
+    users.splice(idx,1);
+    localStorage.setItem('gushi_users',JSON.stringify(users));
+    localStorage.removeItem('gushi_fav_'+u.email);
+    addLog('删除用户: '+u.name);
+    renderAdmin();
+  }
+}
+
+// 检查当前用户是否被封禁
+function checkBannedStatus(){
+  if(currentUser&&bannedUsers.includes(currentUser.email)){
+    currentUser=null;
+    sessionStorage.removeItem('gushi_current_user');
+    favIds=[];
+    openModal(`<div class="p-6 text-center"><div class="text-4xl mb-3">🚫</div><h3 class="text-lg font-bold text-red-400 mb-2">账号已被封禁</h3><p class="text-gray-400 text-sm">您的账号已被管理员封禁，如有疑问请联系管理员。</p><button onclick="closeModal();showPage('home')" class="btn-g mt-4 px-6 py-2 text-sm">返回首页</button></div>`);
+    renderUserArea();
+    return true;
+  }
+  return false;
+}
+
+// 显示公告弹窗
+function showAnnouncementModal(){
+  let ann=GS.announcement;
+  if(!ann)return;
+  openModal(`<div class="p-6 text-center max-w-md" style="text-align:center;max-width:400px;margin:0 auto;">
+    <div class="text-3xl mb-3">📢</div>
+    <h3 class="text-xl font-bold t-gold mb-3">网站公告</h3>
+    <p class="text-gray-300 text-sm whitespace-pre-line leading-relaxed" style="text-align:center;word-break:break-word;">${ann}</p>
+    <button onclick="closeModal()" class="btn-g mt-4 px-6 py-2 text-sm">我知道了</button>
+  </div>`);
+}
+
+// ========== 360验证页面 ==========
+function initApp(){
+  renderUserArea();
+  renderStaticElements();
+  if(GS.siteClosed){
+    document.getElementById('app').innerHTML=`<div class="text-center py-20"><div class="text-6xl mb-6">🚧</div><h1 class="text-2xl font-bold t-gold mb-4">${GS.siteCloseMsg}</h1><p class="text-gray-400">请稍后再访问</p></div>`;
+  }else{
+    showPage('home');
+    if(GS.announcementAutoShow)showAnnouncementModal();
+    if(GS.welcomeMsg){setTimeout(()=>{openModal(`<div class="p-6 text-center" style="text-align:center;max-width:400px;margin:0 auto;"><div class="text-3xl mb-3">👋</div><h3 class="text-lg font-bold t-gold mb-3">欢迎</h3><p class="text-gray-300 text-sm leading-relaxed" style="text-align:center;word-break:break-word;">${GS.welcomeMsg}</p><button onclick="closeModal()" class="btn-g mt-4 px-6 py-2 text-sm">知道了</button></div>`)},500);}
+  }
+}
+// 启动
+document.documentElement.style.setProperty('--bg1',GS.themeBg1);
+document.documentElement.style.setProperty('--bg2',GS.themeBg2);
+document.documentElement.style.setProperty('--gold',GS.themeGold);
+document.documentElement.style.setProperty('--cyan',GS.themeCyan);
+// 360验证启动
+let v=document.getElementById('v360');
+let progress=0;
+let pf=v.querySelector('.vpf');
+let lt=v.querySelector('.vlt');
+let si=setInterval(()=>{
+  progress+=0.25;
+  let p=Math.min(100,Math.floor(progress));
+  pf.style.width=p+'%';
+  lt.textContent='安全检测中... '+p+'%';
+  if(progress>=100){
+    clearInterval(si);
+    lt.textContent='验证通过，正在跳转...';
+    setTimeout(()=>{v.style.display='none';initApp()},1000);
+  }
+},10);
+setInterval(()=>{if(currentUser)checkBannedStatus()},5000);
+</script>
+
+</body></html>
